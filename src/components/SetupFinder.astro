@@ -1,0 +1,63 @@
+---
+// Two-question finder that routes to the 2-4 pages that fit. Routing lives in finder.json.
+import data from "../data/finder.json";
+---
+<section class="finder" id="finder" aria-labelledby="finder-title">
+  <div class="wrap">
+    <div class="finder-copy rv">
+      <span class="hand">takes about a minute</span>
+      <h2 id="finder-title">Tell us your space. We will narrow it down.</h2>
+      <p>Pick where you will swing and what you want to spend. You get the two to four pages that fit, instead of every list on the site.</p>
+      <div class="actions"><a class="btn btn-soft" href="/guides/golf-simulator-room-size/">Measure my room first</a></div>
+    </div>
+    <form class="quiz rv" id="quiz" aria-label="Setup finder" data-finder={JSON.stringify(data)}>
+      <fieldset>
+        <legend><span>1</span>Where will you swing?</legend>
+        <div class="opts">
+          {data.space.map((o) => (
+            <div class="opt"><input type="radio" name="space" id={`sp-${o.id}`} value={o.id} checked={o.id === data.defaults.space} /><label for={`sp-${o.id}`}>{o.label}</label></div>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><span>2</span>Budget for everything</legend>
+        <div class="opts">
+          {data.budget.map((o) => (
+            <div class="opt"><input type="radio" name="budget" id={`b-${o.id}`} value={o.id} checked={o.id === data.defaults.budget} /><label for={`b-${o.id}`}>{o.label}</label></div>
+          ))}
+        </div>
+      </fieldset>
+      <div class="result" aria-live="polite">
+        <p id="result-note">Your shortlist</p>
+        <ul id="result-list"></ul>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+  type Opt = { id: string; label: string; pages: string[] };
+  type Data = { pages: Record<string, { href: string; label: string }>; space: Opt[]; budget: Opt[] };
+  const form = document.getElementById("quiz") as HTMLFormElement;
+  const data: Data = JSON.parse(form.dataset.finder!);
+  const list = document.getElementById("result-list")!;
+  const note = document.getElementById("result-note")!;
+  const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  function render() {
+    const s = (form.querySelector("input[name=space]:checked") as HTMLInputElement).value;
+    const b = (form.querySelector("input[name=budget]:checked") as HTMLInputElement).value;
+    const keys: string[] = [];
+    [...data.budget.find((o) => o.id === b)!.pages, ...data.space.find((o) => o.id === s)!.pages].forEach((k) => { if (!keys.includes(k)) keys.push(k); });
+    if (b === "500" && s !== "out") keys.push("mats");
+    const picks = keys.slice(0, 4);
+    note.textContent = `Your shortlist: ${picks.length} pages that fit your space and budget`;
+    list.innerHTML = "";
+    picks.forEach((k) => {
+      const li = document.createElement("li"), a = document.createElement("a");
+      a.href = data.pages[k].href; a.textContent = data.pages[k].label; a.insertAdjacentHTML("beforeend", arrow);
+      li.appendChild(a); list.appendChild(li);
+    });
+  }
+  form.addEventListener("change", render);
+  render();
+</script>

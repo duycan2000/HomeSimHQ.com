@@ -1,0 +1,14 @@
+---
+// Scrolling brand names (text, not logos). Second copy is hidden from assistive tech.
+import data from "../data/products.json";
+const seen = new Set<string>();
+const brands = [...data.products.map((p) => ({ brand: p.brand, review: p.review })), ...data.extraBrands]
+  .filter((b) => (seen.has(b.brand) ? false : (seen.add(b.brand), true)));
+---
+<div class="brands" aria-label="Brands we cover">
+  <p>Brands we cover</p>
+  <div class="marquee">
+    {brands.map((b) => <a href={b.review}>{b.brand}</a>)}
+    {brands.map((b) => <a href={b.review} aria-hidden="true" tabindex="-1">{b.brand}</a>)}
+  </div>
+</div>

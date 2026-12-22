@@ -1,0 +1,55 @@
+{
+ "url": "/how-we-research/",
+ "title": "How We Research Launch Monitors and Simulators",
+ "description": "How HomeSimHQ researches golf launch monitors and simulators: the sources we trust, how we check prices and specs, and what we never claim on our pages.",
+ "h1": "How We Research",
+ "lede": "We do not test hardware ourselves. Here is exactly where our information comes from and how we check it.",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/"
+  },
+  {
+   "name": "How We Research",
+   "href": "/how-we-research/"
+  }
+ ],
+ "body": "<h2 id=\"sources\">Where our information comes from</h2>\n<p>We rank sources by how close they are to the product and how independent they are.</p>\n<div class=\"tbl-wrap rv\"><table><thead><tr><th scope=\"col\">Source</th><th scope=\"col\">What we use it for</th><th scope=\"col\">Examples</th></tr></thead><tbody>\n<tr><th scope=\"row\">Makers</th><td>Specs, space requirements, what is in the box, subscription plans</td><td>Owner's manuals, product pages, support articles</td></tr>\n<tr><th scope=\"row\">Independent reviewers</th><td>Hands-on findings, accuracy comparisons</td><td>Golf publications and review sites that test equipment</td></tr>\n<tr><th scope=\"row\">Owners</th><td>Long-term problems, setup quirks, support experiences</td><td>Forums, Reddit, verified retailer reviews</td></tr>\n<tr><th scope=\"row\">Retailers</th><td>Current prices, bundles, availability</td><td>US golf and simulator retailers</td></tr>\n</tbody></table></div>\n<h2 id=\"checks\">How we check</h2>\n<ul>\n<li><strong>Accuracy claims need two sources.</strong> We do not repeat a maker's accuracy claim on its own; we look for an independent check.</li>\n<li><strong>Prices carry a date.</strong> Every price on a page was checked on the date shown, at the retailer named.</li>\n<li><strong>Owner reports are summarised, not invented.</strong> We describe patterns we can link to, and we do not quote made-up customers.</li>\n<li><strong>Unclear facts are flagged.</strong> If sources disagree, such as two different subscription prices, we say so rather than picking one.</li>\n</ul>\n<h2 id=\"never\">What we never do</h2>\n<ul>\n<li>Claim we tested a product we have not used.</li>\n<li>Let a commission rate decide a ranking.</li>\n<li>Copy another site's text, or use product photos we do not have the right to use.</li>\n</ul>\n<h2 id=\"updates\">Updates and corrections</h2>\n<p>We re-check prices and plans when a page is updated, and every page shows its last update date. If you find an error, <a href=\"/contact/\">tell us</a> and we will correct it.</p>",
+ "tail": "",
+ "faq": [],
+ "schema": [
+  {
+   "@type": "WebPage",
+   "name": "How We Research",
+   "url": "https://www.homesimhq.com/how-we-research/"
+  }
+ ],
+ "updated": "2026-12-10",
+ "hero_side": "",
+ "toc": [
+  {
+   "id": "sources",
+   "label": "Our sources"
+  },
+  {
+   "id": "checks",
+   "label": "How we check"
+  },
+  {
+   "id": "never",
+   "label": "What we never do"
+  },
+  {
+   "id": "updates",
+   "label": "Updates"
+  }
+ ],
+ "extra_js": "",
+ "extra_css": "",
+ "author": false,
+ "related": "",
+ "page_type": "trust",
+ "primary_keyword": "",
+ "published": "2026-12-22",
+ "draft": false
+}

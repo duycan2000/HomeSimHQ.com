@@ -1,0 +1,32 @@
+{
+  "name": "HomeSimHQ",
+  "url": "https://www.homesimhq.com",
+  "tagline": "Launch monitors and home simulators, measured and explained.",
+  "disclosureShort": "Reader-supported: we may earn a commission when you buy through our links.",
+  "disclosureLong": "HomeSimHQ is reader-supported. When you buy through links on our site, we may earn an affiliate commission at no extra cost to you. This never changes which products we recommend.",
+  "nav": [
+    { "label": "Launch monitors", "href": "/launch-monitors/" },
+    { "label": "Simulators", "href": "/golf-simulators/" },
+    { "label": "Screens and projectors", "href": "/simulator-room/" },
+    { "label": "Nets and mats", "href": "/practice/" },
+    { "label": "Guides", "href": "/guides/" }
+  ],
+  "footer": [
+    { "title": "Shop by category", "links": [
+      { "label": "Launch monitors", "href": "/launch-monitors/" },
+      { "label": "Golf simulators", "href": "/golf-simulators/" },
+      { "label": "Screens and projectors", "href": "/simulator-room/" },
+      { "label": "Nets and mats", "href": "/practice/" } ] },
+    { "title": "Popular guides", "links": [
+      { "label": "Golf simulator cost", "href": "/guides/golf-simulator-cost/" },
+      { "label": "Room size", "href": "/guides/golf-simulator-room-size/" },
+      { "label": "Ceiling height", "href": "/guides/golf-simulator-ceiling-height/" },
+      { "label": "All guides", "href": "/guides/" } ] },
+    { "title": "About us", "links": [
+      { "label": "About", "href": "/about/" },
+      { "label": "How we research", "href": "/how-we-research/" },
+      { "label": "Affiliate disclosure", "href": "/affiliate-disclosure/" },
+      { "label": "Privacy policy", "href": "/privacy-policy/" },
+      { "label": "Contact", "href": "/contact/" } ] }
+  ]
+}

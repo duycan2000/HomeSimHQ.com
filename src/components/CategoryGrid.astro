@@ -1,0 +1,40 @@
+---
+// Bento grid of the main categories. Photo tiles where we have a licensed photo, illustrated tiles otherwise.
+import { Picture } from "astro:assets";
+import livingRoom from "../assets/photos/living-room-golf-setup-tv-putting-mat.jpg";
+import mat from "../assets/photos/golf-hitting-mat-wood-floor.jpg";
+import net from "../assets/photos/golfer-swing-hitting-mat-practice-net.jpg";
+---
+<section class="sec" aria-labelledby="cats-title">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <div class="t">
+          <h2 id="cats-title">Everything for your sim room</h2>
+          <p>Start with the launch monitor, then add the screen, projector, enclosure and mat that fit it.</p>
+        </div>
+        <a class="btn btn-quiet" href="/golf-simulators/best-home-golf-simulators/">See complete setups</a>
+      </div>
+      <div class="cats rv">
+        <a class="cat big photo" href="/golf-simulators/">
+          <Picture class="cat-photo" src={livingRoom} formats={["avif", "webp"]} widths={[600, 900, 1200]} sizes="(max-width: 640px) 92vw, (max-width: 1040px) 92vw, 600px" alt="Living room with a wall-mounted TV showing a golf course and a long putting mat on a wood floor" />
+          <div class="cat-text"><b>Golf simulators</b><span>Complete setups for a garage, basement or spare room</span></div>
+        </a>
+        <a class="cat t-orange" href="/launch-monitors/">
+          <div><b>Launch monitors</b><span>Radar and camera units</span></div>
+          <svg class="art" width="130" height="96" viewBox="0 0 130 96" aria-hidden="true"><rect x="24" y="44" width="72" height="40" rx="12" fill="#0E2A47"/><path class="arc" pathLength="1" d="M8 90 Q 60 -10 122 60" fill="none" stroke="#E8590C" stroke-width="3" stroke-linecap="round"/></svg>
+        </a>
+        <a class="cat t-blue" href="/simulator-room/best-golf-simulator-projectors/">
+          <div><b>Projectors</b><span>Short-throw picks by room depth</span></div>
+          <svg class="art" width="130" height="96" viewBox="0 0 130 96" aria-hidden="true"><rect x="30" y="40" width="70" height="36" rx="12" fill="#0E2A47"/><circle cx="54" cy="58" r="10" fill="#9CC8EE"/><rect x="72" y="54" width="18" height="6" rx="3" fill="#B4C5DA"/></svg>
+        </a>
+        <a class="cat photo" href="/simulator-room/best-golf-hitting-mats/">
+          <Picture class="cat-photo" src={mat} formats={["avif", "webp"]} widths={[400, 735]} sizes="(max-width: 640px) 92vw, 300px" alt="Square golf hitting mat with three balls on a light wood floor" />
+          <div class="cat-text"><b>Hitting mats</b><span>Turf that is kind to your joints</span></div>
+        </a>
+        <a class="cat photo" href="/practice/best-golf-nets/">
+          <Picture class="cat-photo" src={net} formats={["avif", "webp"]} widths={[400, 700]} sizes="(max-width: 640px) 92vw, 300px" alt="Golfer finishing a swing on a hitting mat in front of a tall practice net" />
+          <div class="cat-text"><b>Golf nets</b><span>Practice without a full simulator</span></div>
+        </a>
+      </div>
+    </div>
+  </section>

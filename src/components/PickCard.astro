@@ -1,0 +1,25 @@
+---
+// One product card. Values come from products.json; null shows a bracketed placeholder.
+import ProductArt from "./ProductArt.astro";
+interface Props { p: any }
+const { p } = Astro.props;
+const show = (v: unknown, ph: string) => (v === null || v === undefined || v === "" ? `[${ph}]` : String(v));
+const price = p.price == null ? "[$]" : `$${Number(p.price).toLocaleString("en-US")}`;
+const fee = p.yearlyFee == null ? "[fee/yr]" : p.yearlyFee === 0 ? "No yearly fee" : typeof p.yearlyFee === "string" ? p.yearlyFee : `$${p.yearlyFee}/yr`;
+---
+<article class="pick" data-tier={p.tier}>
+  <div class={`pick-img t-${p.tint}`}>
+    <span class="badge">{p.badge}</span>
+    <ProductArt art={p.art} uid={p.id} />
+  </div>
+  <div class="pick-body">
+    <span class="brand">{p.brand}</span>
+    <h3><a href={p.review}>{p.name}</a></h3>
+    <ul class="specs">
+      <li>{show(p.tracking, "tracking")}</li>
+      <li>{show(p.use, "indoor / outdoor")}</li>
+      <li>{fee}</li>
+    </ul>
+    <div class="pick-foot"><span class="price">{price}</span><span class="more">Read review</span></div>
+  </div>
+</article>

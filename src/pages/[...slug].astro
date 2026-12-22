@@ -1,0 +1,11 @@
+---
+import { getCollection } from "astro:content";
+import ArticleLayout from "../layouts/ArticleLayout.astro";
+
+export async function getStaticPaths() {
+  const pages = await getCollection("pages", ({ data }) => !data.draft);
+  return pages.map((p) => ({ params: { slug: p.data.url.replace(/^\/|\/$/g, "") }, props: { data: p.data } }));
+}
+const { data } = Astro.props;
+---
+<ArticleLayout data={data} />

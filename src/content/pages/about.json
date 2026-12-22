@@ -1,0 +1,59 @@
+{
+ "url": "/about/",
+ "title": "About HomeSimHQ",
+ "description": "HomeSimHQ helps US golfers choose a launch monitor or home golf simulator, using maker data, independent tests and owner reports. Here is who we are.",
+ "h1": "About HomeSimHQ",
+ "lede": "We help golfers in the US choose a launch monitor or home simulator that fits their room, budget and goals.",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/"
+  },
+  {
+   "name": "About HomeSimHQ",
+   "href": "/about/"
+  }
+ ],
+ "body": "<h2 id=\"what\">What we do</h2>\n<p>Buying a launch monitor or building a simulator bay means weighing room size, fees, software and accuracy claims that rarely line up from one site to the next. HomeSimHQ puts that information side by side: how much space each unit needs, what you pay every year after buying, and what owners report once the box is open.</p>\n<h2 id=\"how\">How we work</h2>\n<p>We research; we do not run a test lab. Each page is built from maker specs and manuals, independent reviews, US retailer prices and owner reports on forums and retail sites. We say this on every page, and we never describe a product as tested by us. The details are on <a href=\"/how-we-research/\">how we research</a>.</p>\n<h2 id=\"who\">Who writes here</h2>\n<p>Pages are written and checked by the HomeSimHQ editorial team. <span class=\"verify\">CẦN XÁC NHẬN: add the named editor, background and photo before launch</span></p>\n<h2 id=\"money\">How we make money</h2>\n<p>Some links on this site are affiliate links. If you buy through them, we may earn a commission at no extra cost to you. It never decides which products we include or how we rank them. See our <a href=\"/affiliate-disclosure/\">affiliate disclosure</a>.</p>\n<h2 id=\"contact\">Get in touch</h2>\n<p>Spotted an error or an out-of-date price? <a href=\"/contact/\">Contact us</a> and we will check it.</p>",
+ "tail": "",
+ "faq": [],
+ "schema": [
+  {
+   "@type": "WebPage",
+   "name": "About HomeSimHQ",
+   "url": "https://www.homesimhq.com/about/"
+  }
+ ],
+ "updated": "2026-12-10",
+ "hero_side": "",
+ "toc": [
+  {
+   "id": "what",
+   "label": "What we do"
+  },
+  {
+   "id": "how",
+   "label": "How we work"
+  },
+  {
+   "id": "who",
+   "label": "Who writes here"
+  },
+  {
+   "id": "money",
+   "label": "How we make money"
+  },
+  {
+   "id": "contact",
+   "label": "Get in touch"
+  }
+ ],
+ "extra_js": "",
+ "extra_css": "",
+ "author": false,
+ "related": "",
+ "page_type": "trust",
+ "primary_keyword": "",
+ "published": "2026-12-22",
+ "draft": false
+}

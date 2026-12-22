@@ -1,0 +1,21 @@
+---
+// Sticky header: logo, main nav, search, primary CTA. Frosted when scrolled (script in BaseLayout).
+import Logo from "./Logo.astro";
+import site from "../data/site.json";
+const path = Astro.url.pathname;
+---
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <Logo />
+    <nav aria-label="Main">
+      <ul class="nav">
+        {site.nav.map((n) => (
+          <li><a href={n.href} aria-current={path.startsWith(n.href) ? "page" : undefined}>{n.label}</a></li>
+        ))}
+      </ul>
+    </nav>
+    <div class="hdr-right">
+      <a class="btn btn-primary" href="/#finder">Find my setup <span class="ball" aria-hidden="true"></span></a>
+    </div>
+  </div>
+</header>

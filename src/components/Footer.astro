@@ -1,0 +1,23 @@
+---
+// Footer: disclosure plus link columns from site.json.
+import Logo from "./Logo.astro";
+import site from "../data/site.json";
+const year = new Date().getFullYear();
+const { photoCredits = false } = Astro.props;
+---
+<footer class="ftr">
+  <div class="wrap">
+    <div>
+      <Logo inverse />
+      <p>{site.disclosureLong}</p>
+    </div>
+    {site.footer.map((col) => (
+      <div>
+        <h3>{col.title}</h3>
+        <ul>{col.links.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </div>
+    ))}
+  </div>
+  <div class="ftr-bottom"><div class="wrap">© {year} {site.name}. Product names are trademarks of their owners.
+    {photoCredits && <p class="photo-credit">Photos: <a href="https://www.pexels.com/@swingzone-swingzone-2150575315/" rel="nofollow">Swingzone</a>, <a href="https://www.pexels.com/@chiputt-golf-2156691835/" rel="nofollow">Chiputt Golf</a> and <a href="https://www.pexels.com/@kindelmedia/" rel="nofollow">Kindel Media</a> on Pexels; <a href="https://unsplash.com/@chiputt_golf" rel="nofollow">Chiputt Golf</a> on Unsplash.</p>}</div></div>
+</footer>

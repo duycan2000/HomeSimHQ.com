@@ -1,0 +1,64 @@
+---
+// Home hero: sky, hills, tilted sim screen (real photo) with animated ball flights and floating readout chips.
+import { Picture } from "astro:assets";
+import heroPhoto from "../assets/photos/golf-simulator-bay-impact-screen.jpg";
+---
+<section class="hero" aria-labelledby="hero-title">
+    <div class="sky-clouds" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span></div>
+    <div class="hills" aria-hidden="true">
+      <svg viewBox="0 0 1440 260" preserveAspectRatio="none">
+        <path d="M0 120 C 240 60 420 150 700 110 C 980 70 1180 40 1440 90 L1440 260 L0 260 Z" fill="#8DBF8C"/>
+        <path d="M0 170 C 300 120 520 200 820 160 C 1080 126 1260 150 1440 140 L1440 260 L0 260 Z" fill="#5E9E64"/>
+        <path d="M0 210 C 360 180 700 240 1040 205 C 1220 188 1340 196 1440 200 L1440 260 L0 260 Z" fill="#3E7B4F"/>
+      </svg>
+    </div>
+    <div class="wrap hero-in">
+      <div class="hero-copy intro">
+        <h1 id="hero-title">Build the golf sim your room can actually fit</h1>
+        <p class="lede">We compare launch monitors and simulator setups by what matters at home: the space they need, what they measure, and what they cost once the yearly fees are in.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="/launch-monitors/best-golf-launch-monitors/">Compare launch monitors <span class="ball" aria-hidden="true"></span></a>
+          <a class="btn btn-soft" href="/golf-simulators/best-home-golf-simulators/">Plan a full simulator</a>
+        </div>
+        <ul class="pills">
+          <li><i></i>Space needs for every model</li>
+          <li><i></i>3-year cost, fees included</li>
+          <li><i></i>Owner reports, not hype</li>
+        </ul>
+      </div>
+      <div class="bay">
+        <div class="screen">
+          <Picture src={heroPhoto} formats={["avif", "webp"]} widths={[640, 960, 1280]} sizes="(max-width: 1040px) 92vw, 600px" alt="Golf simulator bay with a fairway projected on the impact screen, a stand bag and a teed-up ball" loading="eager" fetchpriority="high" />
+          <svg class="overlay" viewBox="0 0 2000 1334" preserveAspectRatio="none" aria-hidden="true">
+            <path class="flight-path" pathLength="1" d="M1000 1200 C 990 520 1060 330 1140 660" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+            <path class="flight-path p2" pathLength="1" d="M1000 1200 C 980 640 900 470 860 720" fill="none" stroke="#FF8A4C" stroke-width="9" stroke-linecap="round"/>
+            <path class="flight-path p3" pathLength="1" d="M1000 1200 C 1030 760 1150 560 1230 800" fill="none" stroke="#7FB2F5" stroke-width="9" stroke-linecap="round"/>
+            <circle class="land" cx="1140" cy="660" r="22" fill="none" stroke="#FFFFFF" stroke-width="6"/>
+            <circle class="tracer" r="14" fill="#FFFFFF"><animateMotion dur="4.8s" begin="2.6s" repeatCount="indefinite" keyPoints="0;1;1" keyTimes="0;0.55;1" calcMode="spline" keySplines=".3 .1 .4 1;0 0 1 1" path="M1000 1200 C 990 520 1060 330 1140 660"/></circle>
+          </svg>
+        </div>
+        <div class="float f1"><span class="dot" style="background:#3E7B4F"></span>Min. ceiling<b>[ft]</b></div>
+        <div class="float f2"><span class="dot" style="background:#2F80ED"></span>Ball speed<b>[mph]</b></div>
+        <div class="float f3"><span class="dot" style="background:#E8590C"></span>Carry<b>[yd]</b></div>
+        <div class="note" aria-hidden="true">
+          <svg width="54" height="46" viewBox="0 0 54 46"><path d="M50 40 C 30 40 14 30 10 8" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linecap="round"/><path d="M4 16 L10 6 L17 14" fill="none" stroke="#C2410C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span class="hand">measure your ceiling first</span>
+        </div>
+      </div>
+    </div>
+  </section>
+<script>
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const bay = document.querySelector<HTMLElement>(".bay");
+  const hero = document.querySelector<HTMLElement>(".hero");
+  if (bay && hero && !reduce && matchMedia("(pointer:fine)").matches) {
+    const layers = [...bay.querySelectorAll<HTMLElement>(".float"), bay.querySelector<HTMLElement>(".screen")!].filter(Boolean);
+    layers.forEach((l) => l.classList.add("px"));
+    hero.addEventListener("mousemove", (e) => {
+      const r = hero.getBoundingClientRect();
+      const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+      layers.forEach((l, i) => { const d = l.classList.contains("screen") ? 6 : 14 + i * 4; l.style.translate = `${x * d}px ${y * d}px`; });
+    });
+    hero.addEventListener("mouseleave", () => layers.forEach((l) => (l.style.translate = "0 0")));
+  }
+</script>

@@ -1,0 +1,9 @@
+---
+// Logo mark: navy tile with an orange ball flight. `inverse` for dark backgrounds.
+interface Props { inverse?: boolean }
+const { inverse = false } = Astro.props;
+---
+<a class="logo" href="/">
+  <span class="mark"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 17 Q 10 0 19 13" fill="none" stroke="#E8590C" stroke-width="2.6" stroke-linecap="round"/><circle cx="19" cy="13" r="2.4" fill={inverse ? "#0E2A47" : "#fff"}/></svg></span>
+  HomeSimHQ
+</a>

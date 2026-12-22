@@ -1,0 +1,58 @@
+"""Launch monitor facts used across pages. Every figure maps to a source key in data.SRC.
+seen = lowest current price we saw at a named retailer during research (2026-12-10 unless the note says otherwise)."""
+
+P = {
+ 'stmax': dict(name='SkyTrak ST MAX', brand='SkyTrak', art=('radar-cam', 'blue'), list=2995, seen=1695, seen_at='Shop Indoor Golf sale',
+    tech='Camera + dual Doppler radar', place='Beside the ball', inout='Indoor and outdoor', sim='Membership: Essential $129.99, Core $299.99, Elite $599.99 a year',
+    sim_short='$129.99–$599.99/yr', space='Swing room only (sits beside the ball)', review='/launch-monitors/skytrak-st-max-review/', slug='skytrak-st-max',
+    src=['stmax_sig', 'stmax_lineup', 'stmax_golflink', 'stmax_stymie']),
+ 'mlm2pro': dict(name='Rapsodo MLM2PRO', brand='Rapsodo', art=('radar-cam', 'orange'), list=699.99, seen=549.99, seen_at='PlayBetter sale',
+    tech='Doppler radar + two cameras', place='6.5–8.5 ft behind the ball', inout='Indoor and outdoor', sim='Premium: $199.99 for 1 year, $329.99 for 2 years, $599.99 lifetime (45-day trial included)',
+    sim_short='$199.99/yr or $599.99 once', space='About 14.5–16.5 ft deep (8 ft ball to net + unit behind)', review='/launch-monitors/rapsodo-mlm2pro-review/', slug='rapsodo-mlm2pro',
+    src=['mlm_pb', 'mlm_pb_sale', 'mlm_space', 'ros_mlm', 'mlm_awesome']),
+ 'square': dict(name='Square Golf Launch Monitor', brand='Square Golf', art=('side-cam', 'green'), list=699.99, seen=699.99, seen_at='Shop Indoor Golf',
+    tech='Camera (photometric)', place='Beside the ball (42 cm out, 15 cm forward)', inout='Indoor only', sim='No subscription; 1,000 welcome credits for its own courses, GSPro and E6 Connect plug-ins at no extra charge',
+    sim_short='None (credits for own courses)', space='Swing room only', review='/launch-monitors/square-golf-launch-monitor-review/', slug='square-golf',
+    src=['ros_square', 'pb_square_space', 'sq_pb', 'sq_sig_review', 'sq_sig']),
+ 'r10': dict(name='Garmin Approach R10', brand='Garmin', art=('radar-small', 'mist'), list=599.99, seen=399.99, seen_at='Walmart (seen during research)',
+    tech='Doppler radar', place='6–8 ft behind the ball', inout='Indoor and outdoor', sim='Garmin Golf membership for Home Tee Hero: $9.99/month or $99.99/year at launch',
+    sim_short='$99.99/yr (Garmin Golf)', space='About 14–16 ft deep (8 ft+ ball to net + unit behind)', review='/launch-monitors/garmin-approach-r10-review/', slug='garmin-approach-r10',
+    src=['r10_toms', 'r10_faq', 'r10_9to5', 'r10_target']),
+ 'lm1': dict(name='Shot Scope LM1', brand='Shot Scope', art=('tower', 'orange'), list=199.99, seen=199.99, seen_at='PGA Tour Superstore, Fairway Jockey',
+    tech='Doppler radar', place='Behind the ball', inout='Indoor and outdoor', sim='No simulator play; no subscription',
+    sim_short='None (no sim play)', space='Not published by Shot Scope', review='/launch-monitors/shot-scope-lm1-review/', slug='shot-scope-lm1',
+    src=['lm1_golfcom', 'lm1_carls', 'lm1_gm', 'lm1_fj']),
+ 'mevo2': dict(name='FlightScope Mevo Gen2', brand='FlightScope', art=('radar-small', 'blue'), list=None, seen=1299, seen_at='PlayBetter ("from" price)',
+    tech='Radar + camera (Fusion Tracking)', place='Behind the ball', inout='Indoor and outdoor', sim='No subscription; Pro Package is a one-time add-on',
+    sim_short='None', space='Several feet behind + about 8–10 ft ball flight', review=None, slug='flightscope-mevo-gen2',
+    src=['mevo_pb', 'mevo_fs']),
+ 'blp': dict(name='Bushnell Launch Pro (Circle B)', brand='Bushnell Golf', art=('side-cam', 'orange'), list=2499, seen=None, seen_at='',
+    tech='Three cameras (Foresight GC3 platform)', place='Beside the ball', inout='Indoor and outdoor', sim='Free tier; Silver $199/yr; Gold for simulation and GSPro ($499 on Bushnell page, $599 per Sep 2026 plan list)',
+    sim_short='$199–$599/yr', space='Swing room; about 2 ft from the tee', review='/launch-monitors/bushnell-launch-pro-review/', slug='bushnell-launch-pro',
+    src=['blp_mgs', 'blp_bushnell', 'blp_ga', 'sig_placement']),
+ 'gc3': dict(name='Foresight GC3', brand='Foresight Sports', art=('side-cam', 'blue'), list=6999.99, seen=3999, seen_at='Amazon bundle (via Slickdeals)',
+    tech='Three cameras', place='Beside the ball', inout='Indoor and outdoor', sim='Ships with a 30-day Foresight+ trial; ongoing fee for simulation not confirmed',
+    sim_short='Unclear since Sep 2026', space='Swing room; about 2 ft from the tee', review='/launch-monitors/foresight-gc3-review/', slug='foresight-gc3',
+    src=['gc3_bb', 'gc3_slick', 'gc3_pb_update', 'gc3_mgs_sub']),
+ 'r50': dict(name='Garmin Approach R50', brand='Garmin', art=('side-cam', 'mist'), list=4999.99, seen=4499.99, seen_at='Abt, with rebate ending 12/28/2026',
+    tech='Three cameras, built-in touchscreen simulator', place='Beside the ball (about 1.5 ft)', inout='Indoor and outdoor', sim='Built-in simulator; Garmin Golf membership adds weekly tournaments',
+    sim_short='Optional', space='Swing room only', review='/launch-monitors/garmin-approach-r50-review/', slug='garmin-approach-r50',
+    src=['r50_gm', 'r50_abt', 'r50_sea']),
+ 'kit': dict(name='Full Swing KIT', brand='Full Swing', art=('radar-cam', 'mist'), list=4999, seen=3999, seen_at='Troon shop, Best Buy',
+    tech='24 GHz radar + video camera', place='Behind the ball', inout='Indoor and outdoor', sim='App with indoor course play; check current plan before buying',
+    sim_short='Check current plan', space='Radar needs depth behind the ball', review='/launch-monitors/full-swing-kit-review/', slug='full-swing-kit',
+    src=['kit_troon', 'kit_nbc']),
+ 'xo2': dict(name='Uneekor EYE XO2', brand='Uneekor', art=('overhead', 'blue'), list=10999, seen=7999, seen_at='Shop Indoor Golf, PlayBetter',
+    tech='Three infrared cameras, ceiling mounted', place='Overhead', inout='Indoor only', sim='Player tier included; Pro tier and third-party software extra',
+    sim_short='Pro tier optional', space='Ceiling mount, 28 × 21 in hitting zone', review='/launch-monitors/uneekor-eye-xo2-review/', slug='uneekor-eye-xo2',
+    src=['xo2_uneekor', 'xo2_sig']),
+ 'io': dict(name='Trackman iO (Home)', brand='Trackman', art=('overhead', 'orange'), list=13995, seen=13995, seen_at='Golf Galaxy, Trackman',
+    tech='Radar + infrared + high-speed imaging, ceiling mounted', place='Overhead', inout='Indoor only', sim='Home software: first year included, then $700/year',
+    sim_short='$700/yr after year 1', space='No minimum distance in front or behind; choose ceiling height at order', review='/launch-monitors/trackman-launch-monitor-review/', slug='trackman-io',
+    src=['io_tm', 'io_gg']),
+}
+
+def money(v):
+    if v is None:
+        return '—'
+    return f'${v:,.2f}' if v % 1 else f'${v:,.0f}'

@@ -1,0 +1,74 @@
+---
+// Shared frame for hubs, buying guides, reviews, guides and trust pages.
+import BaseLayout from "./BaseLayout.astro";
+import "../styles/article.css";
+
+interface Props {
+  data: {
+    url: string; title: string; description: string; h1: string; lede: string; page_type: string;
+    crumbs: { name: string; href: string }[]; hero_side: string; body: string; tail: string;
+    faq: { q: string; a: string }[]; toc: { id: string; label: string }[]; schema: Record<string, unknown>[];
+    related: string; extra_js: string; extra_css: string; author: boolean; updated: Date;
+  };
+}
+const { data: d } = Astro.props;
+const strip = (s: string) => s.replace(/<[^>]+>/g, "");
+const schema = [...d.schema];
+if (d.faq.length) schema.push({ "@type": "FAQPage", mainEntity: d.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: strip(f.a) } })) });
+const breadcrumbs = d.crumbs.filter((c) => c.href !== "/");
+const updated = d.updated.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
+const isArticle = ["pillar", "best-list", "review", "comparison", "guide"].includes(d.page_type);
+const hasToc = d.toc.length > 0;
+---
+<BaseLayout title={d.title} description={d.description} ogType={isArticle ? "article" : "website"} schema={schema} breadcrumbs={breadcrumbs}>
+  {d.extra_css && <style is:inline set:html={d.extra_css} />}
+  <nav class="crumbs wrap" aria-label="Breadcrumb"><ol>
+    {d.crumbs.map((c, i) => i < d.crumbs.length - 1 ? <li><a href={c.href}>{c.name}</a></li> : <li aria-current="page">{c.name}</li>)}
+  </ol></nav>
+  <header class="a-hero">
+    <svg class="arc-deco" width="520" height="300" viewBox="0 0 520 300" aria-hidden="true"><path d="M10 290 Q 260 -80 510 230" fill="none" stroke="#E8590C" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/><circle cx="510" cy="230" r="7" fill="#fff" stroke="#E8590C" stroke-width="3"/></svg>
+    <div class="wrap">
+      <div>
+        <h1 set:html={d.h1} />
+        <p class="lede" set:html={d.lede} />
+        {d.author && (
+          <div class="meta">
+            <span class="who"><span class="avatar" aria-hidden="true">HS</span><span>By <a href="/about/">HomeSimHQ editors</a></span></span>
+            <span>Updated <time datetime={d.updated.toISOString().slice(0, 10)}>{updated}</time></span>
+            <span><a href="/how-we-research/">How we research</a></span>
+          </div>
+        )}
+      </div>
+      <div class="hero-side" set:html={d.hero_side} />
+    </div>
+  </header>
+  <div class={hasToc ? "wrap layout" : "wrap"}>
+    {hasToc && (
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol>
+        {d.toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}
+      </ol></nav>
+    )}
+    <article class="prose" style={hasToc ? undefined : "max-width:none;padding-top:48px"}>
+      <Fragment set:html={d.body} />
+      {d.faq.length > 0 && (
+        <Fragment>
+          <h2 id="faq">Questions people ask</h2>
+          <div class="faq">{d.faq.map((f) => <details><summary>{f.q}</summary><div class="ans"><p set:html={f.a} /></div></details>)}</div>
+        </Fragment>
+      )}
+      <Fragment set:html={d.tail} />
+    </article>
+  </div>
+  <Fragment set:html={d.related} />
+  <script>
+    const links = Array.from(document.querySelectorAll<HTMLAnchorElement>(".toc a"));
+    if (links.length && "IntersectionObserver" in window) {
+      const map = new Map(links.map((a) => [a.getAttribute("href")!.slice(1), a]));
+      const so = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) { links.forEach((a) => a.classList.remove("on")); map.get(e.target.id)?.classList.add("on"); }
+      }), { rootMargin: "-20% 0px -70% 0px" });
+      map.forEach((_, id) => { const s = document.getElementById(id); if (s) so.observe(s); });
+    }
+  </script>
+  {d.extra_js && <script is:inline set:html={`(function(){${d.extra_js}})();`} />}
+</BaseLayout>

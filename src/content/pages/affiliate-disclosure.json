@@ -1,0 +1,51 @@
+{
+ "url": "/affiliate-disclosure/",
+ "title": "Affiliate Disclosure | HomeSimHQ",
+ "description": "HomeSimHQ is reader-supported. Learn how affiliate links on our pages work, how we earn commissions, and why they never decide which products we recommend.",
+ "h1": "Affiliate Disclosure",
+ "lede": "HomeSimHQ is reader-supported. Here is how affiliate links work on this site.",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/"
+  },
+  {
+   "name": "Affiliate Disclosure",
+   "href": "/affiliate-disclosure/"
+  }
+ ],
+ "body": "<h2 id=\"links\">How affiliate links work</h2>\n<p>Some links on HomeSimHQ go to retailers or brands through affiliate programs. If you click one and buy something, we may earn a commission. The price you pay does not change.</p>\n<p>Buy buttons and product links that can earn us money carry <code>rel=\"sponsored\"</code>, and every page with them shows a short disclosure near the top.</p>\n<h2 id=\"rankings\">What commissions do not change</h2>\n<p>Commissions do not decide which products we include, how we rank them or what we say about them. We include products we would not earn from when they are the right answer for a reader, and we say when a popular product falls short.</p>\n<h2 id=\"amazon\">Amazon</h2>\n<p>If we join the Amazon Associates program, this section will carry Amazon's required statement. As an Amazon Associate, a site earns from qualifying purchases.</p>\n<h2 id=\"questions\">Questions</h2>\n<p><a href=\"/contact/\">Contact us</a> with any question about how we make money.</p>",
+ "tail": "",
+ "faq": [],
+ "schema": [
+  {
+   "@type": "WebPage",
+   "name": "Affiliate Disclosure",
+   "url": "https://www.homesimhq.com/affiliate-disclosure/"
+  }
+ ],
+ "updated": "2026-12-10",
+ "hero_side": "",
+ "toc": [
+  {
+   "id": "links",
+   "label": "How links work"
+  },
+  {
+   "id": "rankings",
+   "label": "What does not change"
+  },
+  {
+   "id": "questions",
+   "label": "Questions"
+  }
+ ],
+ "extra_js": "",
+ "extra_css": "",
+ "author": false,
+ "related": "",
+ "page_type": "trust",
+ "primary_keyword": "",
+ "published": "2026-12-22",
+ "draft": false
+}

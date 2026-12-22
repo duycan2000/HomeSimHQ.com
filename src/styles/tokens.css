@@ -1,0 +1,17 @@
+/* HomeSimHQ Launch Lab tokens (mirror of the design system tokens.json) */
+:root{
+  --paper:#F3F6FA; --mist:#E8EEF5; --sheet:#FFFFFF;
+  --panel:#0E2A47; --panel-2:#16385D; --panel-ink:#FFFFFF; --panel-muted:#B4C5DA;
+  --ink:#0E2A47; --ink-muted:#46607C; --line:#DCE4EE;
+  --flight:#E8590C; --flight-strong:#C2410C; --flight-soft:#FDE9DD;
+  --radar:#2F80ED; --radar-text:#1D5FBF; --radar-soft:#E3EEFD;
+  --turf:#3E7B4F; --turf-soft:#E2F0E3;
+  --display:"IBM Plex Sans Condensed","Arial Narrow",sans-serif;
+  --sans:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --hand:"Caveat",cursive;
+  --r-card:22px; --r-pill:999px; --r-tile:16px;
+  --shadow:0 1px 2px rgba(14,42,71,.06),0 8px 24px rgba(14,42,71,.08);
+  --shadow-hi:0 2px 4px rgba(14,42,71,.06),0 18px 40px rgba(14,42,71,.14);
+  --ease:cubic-bezier(.22,.8,.24,1);
+}

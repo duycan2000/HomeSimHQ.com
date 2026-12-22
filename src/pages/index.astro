@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Hero from "../components/Hero.astro";
+import PicksCarousel from "../components/PicksCarousel.astro";
+import SetupFinder from "../components/SetupFinder.astro";
+import CategoryGrid from "../components/CategoryGrid.astro";
+import BrandMarquee from "../components/BrandMarquee.astro";
+import GuideCards from "../components/GuideCards.astro";
+import ResearchMethod from "../components/ResearchMethod.astro";
+---
+<BaseLayout
+  photoCredits
+  title="HomeSimHQ: Golf Simulators and Launch Monitors, Measured"
+  description="Pick a launch monitor or home golf simulator by budget and room size. Specs, space needs and yearly fees compared from maker data and owner reports."
+>
+  <Hero />
+  <PicksCarousel />
+  <SetupFinder />
+  <CategoryGrid />
+  <BrandMarquee />
+  <GuideCards />
+  <ResearchMethod />
+</BaseLayout>

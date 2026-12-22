@@ -1,0 +1,32 @@
+{
+  "_note": "Setup finder routing. Each answer maps to pages; the finder shows up to 4, budget pages first.",
+  "pages": {
+    "u500": { "href": "/launch-monitors/best-launch-monitors-under-500/", "label": "Best launch monitors under $500" },
+    "u1000": { "href": "/launch-monitors/best-launch-monitors-under-1000/", "label": "Best launch monitors under $1,000" },
+    "lm": { "href": "/launch-monitors/best-golf-launch-monitors/", "label": "Best golf launch monitors" },
+    "home": { "href": "/golf-simulators/best-home-golf-simulators/", "label": "Best home golf simulators" },
+    "budgetSim": { "href": "/golf-simulators/best-budget-golf-simulators/", "label": "Best budget golf simulators" },
+    "garage": { "href": "/golf-simulators/best-garage-golf-simulators/", "label": "Best garage golf simulators" },
+    "indoor": { "href": "/golf-simulators/best-indoor-golf-simulators/", "label": "Best indoor golf simulators" },
+    "outdoor": { "href": "/golf-simulators/best-outdoor-golf-simulators/", "label": "Best outdoor golf simulators" },
+    "inflatable": { "href": "/golf-simulators/best-inflatable-golf-simulators/", "label": "Best inflatable golf simulators" },
+    "portSim": { "href": "/golf-simulators/best-portable-golf-simulators/", "label": "Best portable golf simulators" },
+    "ceiling": { "href": "/guides/golf-simulator-ceiling-height/", "label": "Ceiling height guide" },
+    "room": { "href": "/guides/golf-simulator-room-size/", "label": "Room size guide" },
+    "nets": { "href": "/practice/best-golf-nets/", "label": "Best golf nets" },
+    "mats": { "href": "/simulator-room/best-golf-hitting-mats/", "label": "Best golf hitting mats" }
+  },
+  "space": [
+    { "id": "garage", "label": "Garage", "pages": ["garage", "room"] },
+    { "id": "room", "label": "Basement or spare room", "pages": ["indoor", "room"] },
+    { "id": "low", "label": "Low ceiling", "pages": ["ceiling", "portSim"] },
+    { "id": "out", "label": "Backyard or range", "pages": ["outdoor", "inflatable"] }
+  ],
+  "budget": [
+    { "id": "500", "label": "Under $500", "pages": ["u500", "nets"] },
+    { "id": "1000", "label": "Under $1,000", "pages": ["u1000", "budgetSim"] },
+    { "id": "mid", "label": "$1,000 to $5,000", "pages": ["budgetSim", "lm"] },
+    { "id": "high", "label": "Over $5,000", "pages": ["home", "lm"] }
+  ],
+  "defaults": { "space": "garage", "budget": "1000" }
+}

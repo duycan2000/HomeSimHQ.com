@@ -1,0 +1,51 @@
+{
+ "url": "/privacy-policy/",
+ "title": "Privacy Policy | HomeSimHQ",
+ "description": "The HomeSimHQ privacy policy: what data our static website handles, how hosting, fonts and affiliate links work, and how to contact us about your privacy.",
+ "h1": "Privacy Policy",
+ "lede": "HomeSimHQ is a static website. We do not run user accounts and we do not sell personal data.",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/"
+  },
+  {
+   "name": "Privacy Policy",
+   "href": "/privacy-policy/"
+  }
+ ],
+ "body": "<p class=\"small\">Last updated December 22, 2026. <span class=\"verify\">CẦN XÁC NHẬN: review with your own legal advice before launch; update when analytics or a newsletter is added</span></p>\n<h2 id=\"collect\">What we collect</h2>\n<p>We do not ask you to create an account or fill in forms. Our hosting provider, Cloudflare, processes technical data such as IP addresses to deliver and protect the site.</p>\n<h2 id=\"third\">Third parties</h2>\n<ul>\n<li><strong>Fonts:</strong> pages load fonts from Google Fonts, which receives your IP address when the font files are requested.</li>\n<li><strong>Affiliate links:</strong> when you click a link to a retailer, that retailer may set cookies to credit the referral. Their privacy policies apply on their sites.</li>\n<li><strong>Analytics:</strong> we do not run analytics at the moment. If we add them, this page will say which service and what it collects.</li>\n</ul>\n<h2 id=\"rights\">Your choices</h2>\n<p>You can block cookies in your browser. To ask about your data, <a href=\"/contact/\">contact us</a>.</p>",
+ "tail": "",
+ "faq": [],
+ "schema": [
+  {
+   "@type": "WebPage",
+   "name": "Privacy Policy",
+   "url": "https://www.homesimhq.com/privacy-policy/"
+  }
+ ],
+ "updated": "2026-12-10",
+ "hero_side": "",
+ "toc": [
+  {
+   "id": "collect",
+   "label": "What we collect"
+  },
+  {
+   "id": "third",
+   "label": "Third parties"
+  },
+  {
+   "id": "rights",
+   "label": "Your choices"
+  }
+ ],
+ "extra_js": "",
+ "extra_css": "",
+ "author": false,
+ "related": "",
+ "page_type": "trust",
+ "primary_keyword": "",
+ "published": "2026-12-22",
+ "draft": false
+}

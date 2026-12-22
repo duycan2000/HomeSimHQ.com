@@ -1,0 +1,38 @@
+{
+ "url": "/contact/",
+ "title": "Contact HomeSimHQ",
+ "description": "Contact HomeSimHQ to report an error, an out-of-date price or a question about a launch monitor or golf simulator page. We read every message we receive.",
+ "h1": "Contact",
+ "lede": "Found an error, an old price or a question we have not answered? Send us a note.",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/"
+  },
+  {
+   "name": "Contact",
+   "href": "/contact/"
+  }
+ ],
+ "body": "<h2 id=\"email\">Email</h2>\n<p><a href=\"mailto:hello@homesimhq.com\">hello@homesimhq.com</a> <span class=\"verify\">CẦN XÁC NHẬN: create this mailbox or replace the address</span></p>\n<p>Please include the page address and what you think needs fixing. We check corrections against our sources and update the page when they hold up.</p>\n<h2 id=\"note\">Please note</h2>\n<p>We are a research site, not a retailer. For orders, returns or warranty claims, contact the store or maker you bought from.</p>",
+ "tail": "",
+ "faq": [],
+ "schema": [
+  {
+   "@type": "WebPage",
+   "name": "Contact",
+   "url": "https://www.homesimhq.com/contact/"
+  }
+ ],
+ "updated": "2026-12-10",
+ "hero_side": "",
+ "toc": [],
+ "extra_js": "",
+ "extra_css": "",
+ "author": false,
+ "related": "",
+ "page_type": "trust",
+ "primary_keyword": "",
+ "published": "2026-12-22",
+ "draft": false
+}

@@ -1,0 +1,21 @@
+---
+// Price-drop email signup. Form posts to /subscribe/ (not wired yet).
+---
+<section class="alerts" aria-labelledby="alerts-title" style="margin-top:24px">
+    <svg class="deco" width="380" height="260" viewBox="0 0 380 260" aria-hidden="true"><path d="M10 250 Q 190 -60 370 200" fill="none" stroke="#E8590C" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
+    <div class="wrap">
+      <div class="rv">
+        <span class="hand">one email, only when a price moves</span>
+        <h2 id="alerts-title">Get a note when a model you like drops in price</h2>
+        <p>One short email when a launch monitor or simulator package we cover changes price. Nothing else, and you can leave any time.</p>
+      </div>
+      <form class="rv" action="/subscribe/" method="post">
+        <label for="alert-email" class="skip">Email address</label>
+        <div class="alert-form">
+          <input id="alert-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <button class="btn btn-primary" type="submit">Send me price drops <span class="ball" aria-hidden="true"></span></button>
+        </div>
+        <p class="alert-note">We never share your email. See our <a href="/privacy-policy/">privacy policy</a>.</p>
+      </form>
+    </div>
+  </section>
