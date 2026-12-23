@@ -1,6 +1,6 @@
 {
   // Static site on Cloudflare Workers (static assets only, no Worker code): requests for assets are free.
-  "name": "homesimhq",
+  "name": "homesimhq-com",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./dist",

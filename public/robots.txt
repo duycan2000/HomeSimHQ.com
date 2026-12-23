@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# AI crawlers are allowed on purpose (GEO): GPTBot, ClaudeBot, PerplexityBot, Google-Extended
-Sitemap: https://www.homesimhq.com/sitemap-index.xml
