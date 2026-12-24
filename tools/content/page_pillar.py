@@ -95,6 +95,7 @@ def build():
 <tr><th scope="row">Camera (side)</th><td>Beside the ball</td><td>Room to swing</td><td>Most models</td><td>Square Golf (indoor only), Foresight GC3, Garmin R50</td></tr>
 <tr><th scope="row">Overhead</th><td>Ceiling</td><td>Room to swing</td><td class="no">No</td><td>Uneekor EYE XO2, Trackman iO</td></tr>
 </tbody></table></div>
+<p>Weighing two premium systems? Our head-to-heads cover {L('/launch-monitors/skytrak-vs-trackman/', 'SkyTrak vs TrackMan')}, {L('/launch-monitors/foresight-gcquad-vs-trackman/', 'GCQuad vs TrackMan')}, {L('/launch-monitors/trackman-vs-uneekor/', 'TrackMan vs Uneekor')}, {L('/launch-monitors/full-swing-vs-trackman/', 'Full Swing vs TrackMan')}, {L('/launch-monitors/golfzon-vs-trackman/', 'Golfzon vs TrackMan')} and {L('/launch-monitors/trackman-4-vs-trackman-io/', 'TrackMan 4 vs iO')}.</p>
 <p>The full trade-offs are in {L('/guides/radar-vs-camera-launch-monitors/', 'radar vs camera launch monitors')}. For ceiling-mounted units, see {L('/launch-monitors/best-overhead-launch-monitors/', 'the best overhead launch monitors')}.</p>
 
 <h2 id="cost">The yearly fee changes the real price</h2>
