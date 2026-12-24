@@ -9,11 +9,12 @@ interface Props {
   title: string;
   description: string;
   ogType?: "website" | "article";
+  image?: string;
   schema?: Record<string, unknown>[];
   breadcrumbs?: { name: string; href: string }[];
   photoCredits?: boolean;
 }
-const { title, description, ogType = "website", schema = [], breadcrumbs = [], photoCredits = false } = Astro.props;
+const { title, description, image, ogType = "website", schema = [], breadcrumbs = [], photoCredits = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
 const crumbs = [{ name: "Home", href: "/" }, ...breadcrumbs];
 const graph = [
@@ -35,6 +36,8 @@ const graph = [
   <meta property="og:description" content={description} />
   <meta property="og:type" content={ogType} />
   <meta property="og:url" content={canonical} />
+  {image && <meta property="og:image" content={new URL(image, Astro.site).href} />}
+  {image && <meta name="twitter:card" content="summary_large_image" />}
   <meta name="robots" content={import.meta.env.PUBLIC_INDEXABLE === "true" ? "index, follow, max-image-preview:large" : "noindex, nofollow"} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />

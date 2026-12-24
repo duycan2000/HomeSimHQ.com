@@ -68,7 +68,7 @@ def build():
 <li><span class="tag">Floor</span><span><b>8 ft</b> works only with shortened or partial swings</span></li></ul></div>"""
     body = f"""
 <h2 id="consensus">What makers and dealers say</h2>
-<p>Ceiling height comes up first in almost every simulator build because it is the one dimension you usually cannot change. The numbers below come from simulator makers, dealers and an independent review site. They agree more than they disagree.</p>
+<p>Golf simulator ceiling height comes up first in almost every build because it is the one dimension you usually cannot change. The numbers below come from simulator makers, dealers and an independent review site. They agree more than they disagree.</p>
 <div class="tbl-wrap rv"><table><caption>Published ceiling guidance, checked December 10, 2026</caption>
 <thead><tr><th scope="col">Source</th><th scope="col">Minimum</th><th scope="col">Recommended</th><th scope="col">Note</th></tr></thead><tbody>
 <tr><th scope="row">Trackman (maker)</th><td class="num">10 ft</td><td>More is better</td><td>Calls 10 ft the practical floor, not a luxury</td></tr>
@@ -110,7 +110,7 @@ def build():
   </div>
 </form>
 
-<h2 id="measure">How to check your own room</h2>
+<h2 id="measure">How to check your golf simulator ceiling height</h2>
 <p>Tables give a starting point. A ten-minute check in your actual room tells you more.</p>
 <ol>
 <li><strong>Measure the lowest point, not the average.</strong> Beams, light fittings, a garage door track or opener can sit well below the ceiling. Measure from the floor where you will stand.</li>

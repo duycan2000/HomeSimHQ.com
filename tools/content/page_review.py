@@ -54,12 +54,12 @@ def build():
     body = f"""
 {disclosure()}
 <div class="quick rv"><h2>The short version</h2>
-<p>The R10 is a small radar launch monitor that gives club and ball numbers for a few hundred dollars. It is at its best on the range or hitting into a backyard net with room to spare. In a short garage it has less flight to read, and owners report short carry numbers indoors.</p></div>
+<p>The Garmin Approach R10 is a small radar launch monitor that gives club and ball numbers for a few hundred dollars. It is at its best on the range or hitting into a backyard net with room to spare. In a short garage it has less flight to read, and owners report short carry numbers indoors.</p></div>
 
 <div class="fit rv" style="margin-top:20px"><div class="good"><b>Buy it if</b><ul><li>You want club path, face angle and spin data under $600</li><li>You practice at the range as much as at home</li><li>You can give it about 14–16 ft of depth</li></ul></div>
 <div class="bad"><b>Skip it if</b><ul><li>Your room is under about 14 ft deep</li><li>You want official GSPro support</li><li>You want camera-level indoor accuracy</li></ul></div></div>
 
-<h2 id="specs">Specs that matter</h2>
+<h2 id="specs">Garmin Approach R10 specs that matter</h2>
 <div class="tbl-wrap rv"><table><caption>From Garmin's listing and independent reviews</caption><tbody>
 <tr><th scope="row">Price</th><td>{money(p['list'])} list; {money(p['seen'])} seen at Walmart {V('confirm')}</td></tr>
 <tr><th scope="row">Tracking</th><td>Doppler radar, sits behind the ball</td></tr>

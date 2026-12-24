@@ -21,6 +21,13 @@ for f in os.listdir(DEST):
 seen = set()
 IMAGES = json.load(open(os.path.join(DATA, 'images.json'))) if os.path.exists(os.path.join(DATA, 'images.json')) else {}
 def place_images(d):
+    ims = IMAGES.get(d['url'], [])
+    if ims and '{IMG1}' not in d['body'] and '{IMG1}' not in d['hero_side']:
+        i = d['body'].find('</p>')
+        if i != -1:
+            d['body'] = d['body'][:i+4] + '\n{IMG1}\n' + d['body'][i+4:]
+    if ims:
+        d['image'] = ims[0]['src']
     for k in ('body', 'hero_side'):
         for i in range(1, 6):
             tag = '{IMG%d}' % i

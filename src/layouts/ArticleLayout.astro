@@ -20,7 +20,7 @@ const updated = d.updated.toLocaleDateString("en-US", { year: "numeric", month: 
 const isArticle = ["pillar", "best-list", "review", "comparison", "guide"].includes(d.page_type);
 const hasToc = d.toc.length > 0;
 ---
-<BaseLayout title={d.title} description={d.description} ogType={isArticle ? "article" : "website"} schema={schema} breadcrumbs={breadcrumbs}>
+<BaseLayout title={d.title} description={d.description} image={d.image} ogType={isArticle ? "article" : "website"} schema={schema} breadcrumbs={breadcrumbs}>
   {d.extra_css && <style is:inline set:html={d.extra_css} />}
   <nav class="crumbs wrap" aria-label="Breadcrumb"><ol>
     {d.crumbs.map((c, i) => i < d.crumbs.length - 1 ? <li><a href={c.href}>{c.name}</a></li> : <li aria-current="page">{c.name}</li>)}

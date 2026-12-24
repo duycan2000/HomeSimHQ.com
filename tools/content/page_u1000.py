@@ -40,9 +40,9 @@ def build():
 <li><span class="tag">Under $250</span><span><a href="#lm1"><b>Shot Scope LM1</b></a>, {money(P['lm1']['list'])}</span></li></ul></div>"""
     body = f"""
 {disclosure()}
-<p>Under $1,000 you can choose a radar unit that sits behind you or a camera that sits beside the ball. That choice matters more than any spec sheet, because it decides whether the monitor fits your room. We start with the picks, then show the room math and the cost after three years.</p>
+<p>The best launch monitors under $1,000 come in two kinds: a radar unit that sits behind you or a camera that sits beside the ball. That choice matters more than any spec sheet, because it decides whether the monitor fits your room. We start with the picks, then show the room math and the cost after three years.</p>
 
-<h2 id="compare">The four picks side by side</h2>
+<h2 id="compare">Best launch monitors under $1,000, side by side</h2>
 {compare_table(KEYS, 'Prices seen December 10, 2026. Fees are for simulator course play.')}
 
 <h2 id="picks">The picks</h2>

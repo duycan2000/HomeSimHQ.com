@@ -28,7 +28,7 @@ def build():
     body = f"""
 {disclosure()}
 <div class="quick rv"><h2>The short version</h2>
-<p>Golf Daddy is a sensor mat and phone app that turns your swing into a shot in a golf game. It costs $149 and needs no ball, net or screen. Independent reviewers found it entertaining but inaccurate, and MyGolfSpy later called it the worst product it had tried. Buy it as a toy, not as a way to learn your distances.</p></div>
+<p>The Golf Daddy simulator is a sensor mat and phone app that turns your swing into a shot in a golf game. It costs $149 and needs no ball, net or screen. Independent reviewers found it entertaining but inaccurate, and MyGolfSpy later called it the worst product it had tried. Buy it as a toy, not as a way to learn your distances.</p></div>
 
 <div class="fit rv" style="margin-top:20px"><div class="good"><b>Could suit</b><ul><li>Kids or new golfers who want a swing game</li><li>Living rooms with no space for ball flight</li><li>A gift under $150</li></ul></div>
 <div class="bad"><b>Skip it if</b><ul><li>You want real carry distances</li><li>You want to practice for the course with data</li><li>You expect launch monitor accuracy</li></ul></div></div>
@@ -45,7 +45,7 @@ def build():
 <tr><th scope="row">Seller</th><td>Golf Daddy, now run by Benchmark Golf; also sold at Golf Galaxy and Dick's</td></tr>
 </tbody></table></div>
 
-<h2 id="vs-lm">Golf Daddy vs a real launch monitor</h2>
+<h2 id="vs-lm">Golf Daddy simulator vs a real launch monitor</h2>
 <p>The key difference is what gets measured. A launch monitor reads the ball and club at impact with radar or cameras. Golf Daddy estimates the shot from your swing on the mat, so it never sees ball speed, spin or launch.</p>
 <div class="tbl-wrap rv"><table><thead><tr><th scope="col"></th><th scope="col">Golf Daddy</th><th scope="col">Shot Scope LM1</th><th scope="col">Garmin R10</th></tr></thead><tbody>
 <tr><th scope="row">Price</th><td class="num">$149</td><td class="num">$199.99</td><td class="num">$599.99 ($399.99 seen)</td></tr>
@@ -69,6 +69,23 @@ def build():
 <li><strong>TV casting:</strong> one reviewer found phone casting to the TV clunky.</li>
 </ul>
 <p class="small">{V('add 2–3 Reddit r/golf or r/Golfsimulator threads with links before publish')}</p>
+
+<h2 id="who">Who the Golf Daddy simulator suits, and who should skip it</h2>
+<h3>It can make sense if</h3>
+<ul>
+<li>You want a swing game for kids or guests in a room where a real ball cannot fly.</li>
+<li>You like the idea of seeing your swing path on a phone and do not need yardages.</li>
+<li>Your budget is firmly under $200 and the alternative is no golf at home at all.</li>
+</ul>
+<h3>Skip it if</h3>
+<ul>
+<li>You want to learn your real carry distances. Without measuring the ball it cannot give them, and GolferHive saw large yardage errors.</li>
+<li>You plan to build a simulator later. Money spent here does not carry over, while a $199.99 LM1 or a Garmin R10 keeps its value in a future bay.</li>
+<li>You practice on a hard floor and do not want the mat to slide, a problem GolferHive reported.</li>
+</ul>
+<h2 id="setup">Space and setup in practice</h2>
+<p>Because no ball leaves the mat, the Golf Daddy simulator needs only enough room to swing a club safely, which is far less than any launch monitor setup. The trade-off is that what you see on screen is an estimate from your swing, not a measured shot. If you swing indoors, check the ceiling first: a full driver swing needs more height than most living rooms have. Our {L('/guides/golf-simulator-ceiling-height/', 'golf simulator ceiling height guide')} gives the numbers, and the same rule applies with or without a ball.</p>
+<p>Setup itself is simple: place the mat, mount your phone on the included tripod, open the app and cast to a TV if you want a bigger picture. Owners and reviewers mostly complain about reliability once running, not about getting started.</p>
 
 <h2 id="better">Better options for the same goal</h2>
 <div class="tbl-wrap rv"><table><thead><tr><th scope="col">If you want…</th><th scope="col">Look at</th><th scope="col">Price</th></tr></thead><tbody>
@@ -98,5 +115,5 @@ def build():
         h1='Golf Daddy Simulator Review', lede='A $149 sensor mat and phone app that promises simulator golf with no ball. Here is what it measures, what testers and owners found, and what to buy if you want real numbers.',
         crumbs=[('Home', '/'), ('Golf simulators', '/golf-simulators/'), ('Golf Daddy review', URL)],
         hero_side=hero_side, body=body, tail=tail, faq=faq, schema_extra=schema,
-        toc=[('what', 'What you get'), ('vs-lm', 'Vs a launch monitor'), ('testers', 'Independent tests'), ('owners', 'Owner reports'), ('better', 'Better options'), ('faq', 'Questions'), ('sources', 'Sources')],
+        toc=[('what', 'What you get'), ('vs-lm', 'Vs a launch monitor'), ('testers', 'Independent tests'), ('owners', 'Owner reports'), ('who', 'Who it suits'), ('setup', 'Space and setup'), ('better', 'Better options'), ('faq', 'Questions'), ('sources', 'Sources')],
         related=rel)

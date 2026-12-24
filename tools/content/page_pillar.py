@@ -77,9 +77,9 @@ def build():
 <li><span class="tag">Premium</span><span><a href="#gc3"><b>Foresight GC3</b></a>, {money(P['gc3']['seen'])} seen</span></li></ul></div>"""
     body = f"""
 {disclosure()}
-<p>A launch monitor measures your club and ball at impact and works out where the shot would go. Prices run from $200 to over $13,000, and the right one depends on two things more than any spec: how deep your room is and whether you will also take it to the range. This guide ranks twelve models by the job they do best. If you are new to the category, start with {L('/guides/what-is-a-launch-monitor/', 'what a launch monitor is')}.</p>
+<p>A launch monitor measures your club and ball at impact and works out where the shot would go. Prices run from $200 to over $13,000, and the right one depends on two things more than any spec: how deep your room is and whether you will also take it to the range. This guide ranks the twelve best golf launch monitors by the job each does best. If you are new to the category, start with {L('/guides/what-is-a-launch-monitor/', 'what a launch monitor is')}.</p>
 
-<h2 id="compare">All twelve at a glance</h2>
+<h2 id="compare">The best golf launch monitors at a glance</h2>
 {compare_table(KEYS, 'Lowest price we saw on December 10, 2026; list price where no sale was found')}
 
 <h2 id="picks">The picks</h2>
@@ -102,6 +102,16 @@ def build():
 <p>Many launch monitors need a plan for course play or full data. Three years in, the fee can add more than the device cost on budget units.</p>
 <div class="tbl-wrap rv"><table><caption>Device plus three years of the plan needed for course play</caption><thead><tr><th scope="col">Model</th><th scope="col">Device</th><th scope="col">Plan</th><th scope="col">3-year total</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="small">{V('confirm which SkyTrak tier includes course play; Garmin price is the launch price')} Full plan details: {L('/guides/launch-monitor-subscription-costs/', 'launch monitor subscription costs')}.</p>
+
+<h2 id="choose">How to choose a launch monitor</h2>
+<h3>Measure the room before the budget</h3>
+<p>Radar units such as the Garmin R10 and FlightScope Mevo Gen2 sit behind you and need room to watch the ball fly, so indoors they want a deep room. Camera units such as Square Golf, SkyTrak and the Foresight GC3 sit beside the ball and work in shorter spaces. Overhead units like the Uneekor EYE XO2 need ceiling height and a fixed install. Our {L('/guides/golf-simulator-ceiling-height/', 'ceiling height guide')} covers the vertical side.</p>
+<h3>Decide where you will use it</h3>
+<p>If you also want numbers at the range, a portable radar or a battery camera unit makes sense. If it never leaves the simulator room, an overhead or plugged-in camera unit gives the most consistent indoor data.</p>
+<h3>Count the plan, not just the price</h3>
+<p>The cheapest device is not always the cheapest to own. Add three years of whatever plan includes course play, as in the table above, plus any third-party software such as {L('/simulator-room/best-golf-simulator-software/', 'GSPro or E6')}.</p>
+<h3>Check the data you care about</h3>
+<p>Beginners mostly need carry distance and ball speed. Players working on their swing want club path, face angle and spin, which separates mid-range and premium units from entry radar.</p>
 
 <h2 id="budget">Shopping by budget</h2>
 <ul class="chiprow">
@@ -155,5 +165,5 @@ def build():
         h1='Best Golf Launch Monitors', lede='Twelve launch monitors from $200 to $14,000, ranked by the job each one does best, with the room depth it needs and what you pay every year after buying.',
         crumbs=[('Home', '/'), ('Launch monitors', '/launch-monitors/'), ('Best golf launch monitors', URL)], hero_side=hero_side, body=body, tail=tail, faq=faq,
         schema_extra=[article_schema(URL, 'Best Golf Launch Monitors', desc), item_list(KEYS, URL)],
-        toc=[('compare', 'At a glance'), ('picks', 'The picks'), ('tech', 'Radar or camera'), ('cost', 'Yearly fees'), ('budget', 'By budget'), ('left-out', 'Left out'), ('method', 'How we ranked'), ('faq', 'Questions'), ('sources', 'Sources')],
+        toc=[('compare', 'At a glance'), ('picks', 'The picks'), ('tech', 'Radar or camera'), ('cost', 'Yearly fees'), ('choose', 'How to choose'), ('budget', 'By budget'), ('left-out', 'Left out'), ('method', 'How we ranked'), ('faq', 'Questions'), ('sources', 'Sources')],
         related=rel)
