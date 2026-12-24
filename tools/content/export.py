@@ -4,9 +4,13 @@ import json, os, csv
 import frame
 from helpers import write
 import sys
-import page_review, page_ceiling, page_u1000, page_pillar, page_hub, page_daddy, page_extra, page_gs_pillar
-for mod in (page_review, page_ceiling, page_u1000, page_pillar, page_hub, page_daddy, page_gs_pillar):
-    write(*mod.build())
+import importlib, glob
+SKIP = {'page_extra'}
+MODS = sorted(os.path.basename(f)[:-3] for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'page_*.py')))
+import page_extra
+for m in MODS:
+    if m in SKIP: continue
+    write(*importlib.import_module(m).build())
 for n, c in page_extra.build_hubs() + page_extra.build_trust():
     write(n, c)
 TM = {r['url']: r for r in csv.DictReader(open(os.path.join(DATA, 'golf-topical-map.csv')))}
