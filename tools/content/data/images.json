@@ -202,5 +202,17 @@
    "credit": "Chiputt Golf on Pexels",
    "credit_url": "https://www.pexels.com/photo/indoor-golf-practice-with-artificial-turf-and-golf-equipment-34674997/"
   }
+ ],
+ "/golf-simulators/best-budget-golf-simulators/": [
+  {
+   "slot": 1,
+   "src": "/images/golf-mat-indoor-swing-budget.webp",
+   "alt": "Golfer swinging on a hitting mat at home, the start of one of the best budget golf simulators",
+   "w": 1200,
+   "h": 900,
+   "caption": "A mat, a net and a launch monitor are where most budget builds begin.",
+   "credit": "Chiputt Golf on Unsplash",
+   "credit_url": "https://unsplash.com/photos/person-practicing-golf-swing-indoors-on-a-mat-ALIMs7YpmkI"
+  }
  ]
 }
