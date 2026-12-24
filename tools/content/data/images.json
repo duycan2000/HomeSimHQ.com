@@ -214,5 +214,17 @@
    "credit": "Chiputt Golf on Unsplash",
    "credit_url": "https://unsplash.com/photos/person-practicing-golf-swing-indoors-on-a-mat-ALIMs7YpmkI"
   }
+ ],
+ "/launch-monitors/rapsodo-mlm2pro-review/": [
+  {
+   "slot": 1,
+   "src": "/images/golf-swing-driving-range-launch-monitor.webp",
+   "alt": "Golfer swinging at a driving range, where the Rapsodo MLM2PRO is often used",
+   "w": 1200,
+   "h": 800,
+   "caption": "Radar units like the MLM2PRO work best with room to watch the ball fly.",
+   "credit": "Courtney Cook on Unsplash",
+   "credit_url": "https://unsplash.com/photos/photo-of-man-swinging-golf-driver-SsIIw_MET0E"
+  }
  ]
 }
