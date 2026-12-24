@@ -370,7 +370,7 @@ def how_block(text):
 
 def sources(items):
     return '<h2 id="sources">Sources</h2><ol class="sources-list">' + ''.join(
-        f'<li><a href="{u}" rel="nofollow noopener" target="_blank">{html.escape(t)}</a>{(" " + note) if note else ""}</li>' for t, u, note in items) + '</ol>'
+        f'<li><a href="{u}" rel="noopener" target="_blank">{html.escape(t)}</a>{(" " + note) if note else ""}</li>' for t, u, note in items) + '</ol>'
 
 def related(cards):
     return ('<section class="wrap related" aria-labelledby="rel-t"><h2 id="rel-t">Keep reading</h2><div class="cards">' + ''.join(

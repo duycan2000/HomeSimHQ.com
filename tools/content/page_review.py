@@ -37,7 +37,7 @@ def build():
     y3_sale = 399.99 + 3 * 99.99
     faq = [
         ('Do you need a subscription for the Garmin R10?',
-         'No for practice data. The Garmin Golf membership ($9.99 a month or $99.99 a year at launch) unlocks Home Tee Hero course play and some app features. Awesome Golf works without the Garmin membership but needs its own license.'),
+         'No for practice data. The Garmin Golf membership ($9.99 a month or $99.99 a year at launch) adds Home Tee Hero course play and some app features. Awesome Golf works without the Garmin membership but needs its own license.'),
         ('How much room does the Garmin R10 need indoors?',
          'Garmin says to keep the ball at least 8 ft from the net and the unit sits 6–8 ft behind the ball, so plan on roughly 14–16 ft of depth. A longer flight to the net can improve accuracy.'),
         ('Does the Garmin R10 work with GSPro?',

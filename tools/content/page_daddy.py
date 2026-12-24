@@ -18,7 +18,7 @@ def build():
         ('Is Golf Daddy worth it?', 'As a fun swing game for kids or beginners, it can be. As a practice tool with reliable distances, independent reviewers say no: MyGolfSpy called the experience underwhelming and GolferHive found yardages badly off.'),
         ('Does Golf Daddy work with a real ball?', 'Golf Daddy says it works with or without a ball. It reads your swing through the mat and phone app rather than tracking ball flight, so a real ball does not make the numbers more accurate.'),
         ('How much space does Golf Daddy need?', 'Only enough room to swing a club safely, according to the retailer FAQ. There is no ball flight to track, so you do not need a net or screen depth.'),
-        ('Does Golf Daddy need a subscription?', 'The app is free with the device, but retailers note there are in-app purchases that unlock more of it.'),
+        ('Does Golf Daddy need a subscription?', 'The app is free with the device, but retailers note there are in-app purchases that open up more of it.'),
         ('What is a better alternative to Golf Daddy?', 'For about $200, the Shot Scope LM1 measures real ball speed and carry with no fees. If you want virtual golf, the Garmin R10 on sale near $400 or the Square Golf at $699.99 are true launch monitors.'),
     ]
     hero_side = f"""<div class="verdict rv" style="grid-template-columns:1fr">

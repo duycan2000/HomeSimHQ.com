@@ -62,3 +62,39 @@ def write(name, content):
         f.write(content)
     print(name, len(content))
 
+
+def gcard(rank, pid, label, name, price, specs, why, good, bad, more='', buy_slug=None, art_kind='overhead', tint='blue', was='', where='', review=None):
+    """Generic ranked pick card (packages, nets, mats, projectors)."""
+    a = art(art_kind, tint).replace('RANK', f'<span class="rank">{rank}</span>')
+    w = f'<span class="was">{was}</span>' if was else ''
+    wh = f'<span class="was">{where}</span>' if where else ''
+    b = buy(buy_slug) if buy_slug else ''
+    rv = (' ' + L(review, f'Read our {name} review') + '.') if review else ''
+    return f"""<li><section class="pk rv" id="{pid}" aria-labelledby="{pid}-h">
+  <div class="pk-top">{a}
+    <div class="pk-body">
+      <span class="pk-label">{label}</span>
+      <h3 id="{pid}-h">{name}</h3>
+      <ul class="pk-specs">{''.join(f'<li>{s}</li>' for s in specs)}</ul>
+      <p>{why}</p>
+      <div class="pk-buy"><span class="price">{price}</span>{w}{wh}{b}</div>
+    </div>
+  </div>
+  <div class="pk-why"><div class="good"><b>Good fit if</b><ul>{''.join(f'<li>{g}</li>' for g in good)}</ul></div>
+  <div class="bad"><b>Think twice if</b><ul>{''.join(f'<li>{x}</li>' for x in bad)}</ul></div></div>
+  {f'<p class="pk-more">{more}{rv}</p>' if (more or rv) else ''}
+</section></li>"""
+
+def table(head, rows, caption=''):
+    cap = f'<caption>{caption}</caption>' if caption else ''
+    th = ''.join(f'<th scope="col">{h}</th>' for h in head)
+    body = ''.join('<tr>' + ''.join((f'<th scope="row">{c}</th>' if i == 0 else f'<td>{c}</td>') for i, c in enumerate(r)) + '</tr>' for r in rows)
+    return f'<div class="tbl-wrap rv"><table>{cap}<thead><tr>{th}</tr></thead><tbody>{body}</tbody></table></div>'
+
+def figure(src, alt, w, h, caption=''):
+    """Real photo placed in /public/images (webp). Credit goes in the caption."""
+    cap = f'<figcaption>{caption}</figcaption>' if caption else ''
+    return f'<figure class="rv"><img src="{src}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async" style="width:100%;height:auto;border-radius:22px">{cap}</figure>'
+
+def ext(url, text):
+    return f'<a href="{url}" rel="noopener" target="_blank">{text}</a>'

@@ -21,7 +21,7 @@ def build():
                   'Camera plus dual Doppler radar, no club stickers, and it sits beside the ball so a short room is fine. It also goes to the range. The catch is a yearly membership for course play.',
                   ['You want one unit for the garage and the range', 'Your room is short on depth', 'You can live with a yearly plan'],
                   ['You want no subscription at all', 'You need more than about 4 hours of battery'],
-                  f'SkyTrak has replaced the SkyTrak+ with the ST MAX and ST PRO. {V("tier that unlocks course play")}'),
+                  f'SkyTrak has replaced the SkyTrak+ with the ST MAX and ST PRO. {V("tier that includes course play")}'),
         pick_card(2, 'mlm2pro', 'Best under $1,000',
                   'Radar and two cameras with impact video for $699.99, and a lifetime Premium option so the fee stops at some point.',
                   ['You hit indoors and outdoors', 'You want swing video', 'You have about 15 ft of depth'],
@@ -101,7 +101,7 @@ def build():
 <h2 id="cost">The yearly fee changes the real price</h2>
 <p>Many launch monitors need a plan for course play or full data. Three years in, the fee can add more than the device cost on budget units.</p>
 <div class="tbl-wrap rv"><table><caption>Device plus three years of the plan needed for course play</caption><thead><tr><th scope="col">Model</th><th scope="col">Device</th><th scope="col">Plan</th><th scope="col">3-year total</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p class="small">{V('confirm which SkyTrak tier unlocks course play; Garmin price is the launch price')} Full plan details: {L('/guides/launch-monitor-subscription-costs/', 'launch monitor subscription costs')}.</p>
+<p class="small">{V('confirm which SkyTrak tier includes course play; Garmin price is the launch price')} Full plan details: {L('/guides/launch-monitor-subscription-costs/', 'launch monitor subscription costs')}.</p>
 
 <h2 id="budget">Shopping by budget</h2>
 <ul class="chiprow">

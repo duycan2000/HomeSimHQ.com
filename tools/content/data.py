@@ -24,7 +24,7 @@ SRC = {
     'r10_target': ('Target: Approach R10 listing with 1-year membership bundle', 'https://target.com/p/garmin-approach-r10-golf-launch-monitor-indoor-simulator/-/A-94175456'),
     'r10_forum_short': ('Garmin Forums: "R10 distances seem off" owner thread', 'https://forums.garmin.com/outdoor-recreation/golf/f/approach-r10/271911/r10-distances-seem-off/1303916'),
     'r10_forum_gspro': ('Garmin Forums: R10 and third-party apps (GSPro support)', 'https://forums.garmin.com/outdoor-recreation/golf/f/approach-r10/331028/r10-working-with-app/1609399'),
-    'awesome_garmin': ('Awesome Golf docs: Garmin Golf membership and Awesome Golf licences', 'https://insights.awesome-golf.com/reference/licenses/with-garmin-golf-subscription'),
+    'awesome_garmin': ('Awesome Golf docs: Garmin Golf membership and Awesome Golf licenses', 'https://insights.awesome-golf.com/reference/licenses/with-garmin-golf-subscription'),
     'pb_r10_space': ('PlayBetter: Garmin R10 space requirements', 'https://www.playbetter.com/blogs/golf/garmin-approach-r10-golf-simulator-space-requirements'),
     'golfcom_r50': ('GOLF.com: Garmin Approach R50 hands-on (mentions R10 value)', 'https://golf.com/gear/garmin-approach-r50-launch-monitor/?amp=1'),
     'mlm_space': ('Shop Indoor Golf: Rapsodo MLM2PRO specs and space requirements', 'https://shopindoorgolf.com/blogs/product-manuals-guides/rapsodo-mlm2pro-manuals-guides'),

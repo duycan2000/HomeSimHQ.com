@@ -4,8 +4,8 @@ import json, os, csv
 import frame
 from helpers import write
 import sys
-import page_review, page_ceiling, page_u1000, page_pillar, page_hub, page_daddy, page_extra
-for mod in (page_review, page_ceiling, page_u1000, page_pillar, page_hub, page_daddy):
+import page_review, page_ceiling, page_u1000, page_pillar, page_hub, page_daddy, page_extra, page_gs_pillar
+for mod in (page_review, page_ceiling, page_u1000, page_pillar, page_hub, page_daddy, page_gs_pillar):
     write(*mod.build())
 for n, c in page_extra.build_hubs() + page_extra.build_trust():
     write(n, c)
@@ -15,9 +15,22 @@ os.makedirs(DEST, exist_ok=True)
 for f in os.listdir(DEST):
     if f.endswith('.json'): os.remove(os.path.join(DEST, f))
 seen = set()
+IMAGES = json.load(open(os.path.join(DATA, 'images.json'))) if os.path.exists(os.path.join(DATA, 'images.json')) else {}
+def place_images(d):
+    for k in ('body', 'hero_side'):
+        for i in range(1, 6):
+            tag = '{IMG%d}' % i
+            if tag in d[k]:
+                im = next((x for x in IMAGES.get(d['url'], []) if x['slot'] == i), None)
+                d[k] = d[k].replace(tag, frame_fig(im) if im else '')
+def frame_fig(im):
+    from helpers import figure
+    cap = im.get('caption', '') + (f' Photo: <a href="{im["credit_url"]}" rel="noopener" target="_blank">{im["credit"]}</a>.' if im.get('credit') else '')
+    return figure(im['src'], im['alt'], im['w'], im['h'], cap.strip())
 for d in frame.CAPTURE:
     if d['url'] in seen: continue
     seen.add(d['url'])
+    place_images(d)
     r = TM.get(d['url'], {})
     d['page_type'] = r.get('page_type') or ('trust' if d['url'].count('/') == 2 and d['url'] not in TM else 'page')
     d['primary_keyword'] = r.get('primary_keyword', '')
