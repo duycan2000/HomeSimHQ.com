@@ -13,6 +13,8 @@ SRC.update({
     'sq_gm': ('Golf Monthly: is this the best value launch monitor on the market', 'https://golfmonthly.com/reviews/golf-tech-and-training-aids/is-this-the-best-value-launch-monitor-on-the-market'),
     'sq_gi': ('Golf Insider UK: Square Golf vs TrackMan accuracy test and credit prices', 'https://golfinsideruk.com/square-golf-launch-monitor-review/'),
     'sq_pig': ('Plugged In Golf: Square Golf launch monitor review', 'https://pluggedingolf.com/square-golf-launch-monitor-review/'),
+    'sq_pb2026': ('PlayBetter: Square Golf launch monitor review, 2026 update (GCHawk test, setup, credits)', 'https://www.playbetter.com/blogs/golf-simulator-reviews/square-golf-launch-monitor-review'),
+    'sq_ga': ("Golfer's Authority: Square Golf launch monitor review (Swing Stick, battery, FAQ)", 'https://golfersauthority.com/square-golf-launch-monitor/'),
     'sq_gso': ('The Golf Shop Online: Square Golf pros and cons (credits, battery)', 'https://www.thegolfshoponline.co.uk/blog/?p=9418%2F'),
 })
 
@@ -59,6 +61,7 @@ def build():
 <h2 id="accuracy">Accuracy, according to independent testers</h2>
 <p>We have not tested it ourselves. Here is what reviewers found:</p>
 <ul>
+<li><strong>PlayBetter</strong> tested it against a $19,999 Foresight GCHawk. Ball speed matched or landed within 1 to 2 mph, carry was within a couple of yards from wedges through 3-wood, backspin within a couple hundred rpm, and driver carry usually within 5 yards, sometimes closer to 10.</li>
 <li><strong>Golf Insider UK</strong> ran it against a TrackMan, treating the $20,000-class unit as the benchmark rather than expecting a match.</li>
 <li><strong>Plugged In Golf</strong> summed it up as fun, easy to use and strongly accurate.</li>
 <li><strong>Golf Monthly</strong> came away seriously impressed and called it excellent value next to other budget launch monitors.</li>
@@ -73,10 +76,38 @@ def build():
 <li><strong>Stickers and balls.</strong> Club data depends on stickers, and you need the marked balls, which some golfers find fiddly.</li>
 </ul>
 
+<h2 id="setup">Unboxing and setup</h2>
+<p>The unit is small: PlayBetter measured roughly 7.5 x 2.75 x 2.75 in and about 1 lb. It ships with the Swing Stick but no carry case or impact guard. Setup runs through the app on iOS, Android (version 10 or later) or a Windows PC and takes a couple of minutes using an alignment stick to square the unit to your target line.</p>
+<p>Two habits make the data better. Stick the metallic markers on each club you want club data for, and mark the unit's position on your mat so it goes back in the same spot every session. Left-handed golfers are supported; Golfer's Authority says Square sends a free left-hand base on request.</p>
+
+<h2 id="data">Ball and club data</h2>
+{table(['Ball data', 'Club data'], [
+    ['Ball speed', 'Club path'],
+    ['Launch angle and direction', 'Angle of attack'],
+    ['Spin rate and axis', 'Dynamic loft'],
+    ['Apex', 'Face to target'],
+    ['Carry and total distance', 'Not shown: club head speed, smash factor'],
+], 'Sources: PlayBetter, Golfer\'s Authority.')}
+<p>The missing club head speed and smash factor are the gaps most reviewers point out. If speed training is a big part of your practice, a radar unit like the {L('/launch-monitors/garmin-approach-r10-review/', 'Garmin R10')} reports both.</p>
+
+<h2 id="putting">Putting and short game</h2>
+<p>Putting is unusual at this price. PlayBetter reports putting and chipping ball speed and launch direction within 0.5 mph and 0.5 degrees. That makes the Square one of the few budget units where a simulated round can include real putts rather than auto-putts.</p>
+
+<h2 id="swingstick">The Swing Stick</h2>
+<p>The 27 in Swing Stick lets you swing without hitting a ball and still see path, face, loft and attack angle. It is handy in a room where you cannot hit balls late at night. PlayBetter's reviewer liked it but says it is not a full replacement for hitting real shots, which matches common sense: there is no ball flight to confirm.</p>
+
+<h2 id="battery">Battery, build and warranty</h2>
+<ul>
+<li><strong>Battery:</strong> about 8 hours from a removable 6,000 mAh pack, with spares sold separately (Golfer's Authority).</li>
+<li><strong>Status:</strong> a green or red LED shows when it is ready; a small remote is included.</li>
+<li><strong>Weather:</strong> not waterproof, and water damage can void the warranty.</li>
+<li><strong>Warranty:</strong> 2 years on materials and workmanship.</li>
+</ul>
+
 <h2 id="software">Software and what it costs</h2>
 {table(['Option', 'What you get', 'Cost'], [
     ['Square app practice', 'Range, practice modes, putting', '<span class="num">$0</span>'],
-    ['Square courses', '10+ built-in courses; 1,000 welcome credits ≈ 55 rounds', 'Credits after that'],
+    ['Square courses', '10+ built-in courses; 1 credit per hole, 1,000 welcome credits ≈ 55 rounds', 'Extra credits from about $0.02 each'],
     ['GSPro', 'Realistic course play on a Windows PC', '<span class="num">$250/yr</span> (GSPro)'],
     ['E6 CONNECT / Awesome Golf', 'Third-party sim options', 'Own licenses'],
 ], 'Golf Insider UK lists UK credit packs from £2.99 for about 5 rounds to £17.99 for about 42.')}
@@ -96,8 +127,11 @@ def build():
 ], 'Prices seen December 2026. Shop Indoor Golf listed the Omni on back order until early 2027.')}
 <p>For more options see the {L('/launch-monitors/best-launch-monitors-under-1000/', 'best launch monitors under $1,000')}. To build a full setup around the Square, start with the {L('/golf-simulators/best-budget-golf-simulators/', 'best budget golf simulators')}.</p>
 
+<h2 id="verdict">Our verdict</h2>
+<p>For an indoor-only golfer in a short room, the Square Golf launch monitor is the best value we found: real ball and club data, putting, and no subscription, for $699.99. Its limits are clear. It will not go to the range, it skips club head speed and smash factor, and you live with stickers and marked balls. If those are deal-breakers, the Omni or the MLM2PRO are the next steps up.</p>
+
 <h2 id="method">How we researched this</h2>
-{how_block('We read Square Golf\'s spec sheet via Rain or Shine Golf, reviews from Golf Monthly, Golf Insider UK, Plugged In Golf, PlayBetter and Shop Indoor Golf, and MyGolfSpy\'s forum tester report. We have not tested it ourselves. Prices were checked in December 2026.')}
+{how_block('We read Square Golf\'s spec sheet via Rain or Shine Golf, PlayBetter\'s GCHawk comparison, Golfer\'s Authority\'s long-term notes, reviews from Golf Monthly, Golf Insider UK, Plugged In Golf, PlayBetter and Shop Indoor Golf, and MyGolfSpy\'s forum tester report. We have not tested it ourselves. Prices were checked in December 2026.')}
 """
     tail = sources(src_items(list(k for k in SRC if k.startswith('sq_'))))
     rel = related([
@@ -115,5 +149,5 @@ def build():
         h1='Square Golf Launch Monitor Review', lede='A $700 camera launch monitor that sits beside the ball and skips the subscription. Here is what testers found, how much room it needs and where it falls short.',
         crumbs=[('Home', '/'), ('Launch monitors', '/launch-monitors/'), ('Square Golf launch monitor review', URL)],
         hero_side=hero_side, body=body, tail=tail, faq=faq, schema_extra=schema,
-        toc=[('specs', 'Specs'), ('space', 'Space you need'), ('accuracy', 'Accuracy'), ('owners', 'Owner reports'), ('software', 'Software and cost'), ('omni', 'Home or Omni'), ('alternatives', 'Alternatives'), ('method', 'How we researched'), ('faq', 'Questions'), ('sources', 'Sources')],
+        toc=[('specs', 'Specs'), ('space', 'Space you need'), ('accuracy', 'Accuracy'), ('owners', 'Owner reports'), ('setup', 'Setup'), ('data', 'Data'), ('putting', 'Putting'), ('swingstick', 'Swing Stick'), ('battery', 'Battery'), ('software', 'Software and cost'), ('omni', 'Home or Omni'), ('alternatives', 'Alternatives'), ('verdict', 'Verdict'), ('method', 'How we researched'), ('faq', 'Questions'), ('sources', 'Sources')],
         related=rel)

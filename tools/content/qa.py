@@ -9,7 +9,7 @@ TM = {r['url']: r for r in csv.DictReader(open(os.path.join(HERE, 'data', 'golf-
 FOCUS = json.load(open(os.path.join(HERE, 'data', 'focus.json'))) if os.path.exists(os.path.join(HERE, 'data', 'focus.json')) else {}
 BANNED = ['delve', 'dive into', 'game-changer', 'game changer', 'elevate your game', 'unlock', 'in the realm of', "it's worth noting", 'whether you\'re a beginner',
           'look no further', 'take your game to the next level', 'seamless', 'robust', 'cutting-edge', 'in conclusion', "in today's", 'when it comes to', 'practise', 'colour', 'licence']
-FLOOR = {'pillar': 1500, 'best-list': 1200, 'review': 1200, 'comparison': 900, 'guide': 700}
+FLOOR = {'pillar': 1500, 'best-list': 1200, 'review': 1500, 'comparison': 900, 'guide': 700}
 
 def text(s):
     return H.unescape(re.sub(r'<[^>]+>', ' ', s))

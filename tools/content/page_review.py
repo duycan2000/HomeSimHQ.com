@@ -30,6 +30,20 @@ def space_svg():
 <text class="lbl" x="{x(15)}" y="262">≈ 21 ft in total</text>
 </svg>"""
 
+SRC.update({
+    'r10_pig': ('Plugged In Golf: R10 review (Garmin tolerances, spin on wedges)', 'https://pluggedingolf.com/garmin-approach-r10-launch-monitor-review/'),
+    'r10_giuk': ('Golf Insider UK: R10 vs TrackMan accuracy test', 'https://golfinsideruk.com/garmin-approach-r10-review/'),
+    'r10_gm': ('Golf Monthly: R10 launch monitor review', 'https://golfmonthly.com/reviews/accessories/garmin-approach-r10-launch-monitor-review'),
+    'r10_mgs': ('MyGolfSpy: Garmin R10 accuracy score', 'https://mygolfspy.com/garmin-r10-review/'),
+    'r10_mgs_hype': ('MyGolfSpy: Hype Meter on the R10', 'https://mygolfspy.com/news-opinion/hype-meter-garmin-approach-r10/'),
+    'r10_cdw': ('CDW: R10 verified buyer reviews', 'https://cdw.com/product/garmin-approach-r10-golf-launch-mon/7593374'),
+    'r10_rct': ('Garmin: Approach R10 integration with Titleist RCT balls', 'https://www.garmin.com/en-AU/blog/?p=2674'),
+    'r10_pb': ('PlayBetter: R10 listing (membership price, Home Tee Hero, E6 courses)', 'https://www.playbetter.com/products/garmin-approach-r10-portable-launch-monitor-simulator'),
+    'r10_walmart': ('Walmart: R10 listing', 'https://www.walmart.com/browse/golf-tech/golf-gps/4125_4161_4152_2598172_4428797'),
+    'r10_htm': ('Garmin newsroom: standalone Home Tee Hero app (January 2026)', 'https://www.garmin.com/en-US/newsroom/?p=6074'),
+    'r10_r50': ('Garmin: key differences between R50 and R10 (radar spin axis)', 'https://www.garmin.com/en-NZ/blog/?p=191'),
+})
+
 def build():
     p = P['r10']
     y3_list = 599.99 + 3 * 99.99
@@ -49,7 +63,7 @@ def build():
     ]
     hero_side = f"""<div class="verdict rv" style="grid-template-columns:1fr">
 <div class="v-side"><span style="font-size:14px;color:var(--panel-muted)">Lowest price we saw</span><span class="price">{money(p['seen'])}</span>
-<small>List {money(p['list'])}. Walmart price seen during research {V('re-check price and date before publish')}</small>{buy(p['slug'],'Check today\'s price')}</div></div>"""
+<small>List {money(p['list'])}. Seen at $399.99 on Amazon during a sale; Walmart listed $509.99 in December 2026.</small>{buy(p['slug'],'Check today\'s price')}</div></div>"""
 
     body = f"""
 {disclosure()}
@@ -61,7 +75,7 @@ def build():
 
 <h2 id="specs">Garmin Approach R10 specs that matter</h2>
 <div class="tbl-wrap rv"><table><caption>From Garmin's listing and independent reviews</caption><tbody>
-<tr><th scope="row">Price</th><td>{money(p['list'])} list; {money(p['seen'])} seen at Walmart {V('confirm')}</td></tr>
+<tr><th scope="row">Price</th><td>{money(p['list'])} list; $399.99 seen on sale at Amazon; $509.99 at Walmart</td></tr>
 <tr><th scope="row">Tracking</th><td>Doppler radar, sits behind the ball</td></tr>
 <tr><th scope="row">Numbers shown</th><td>Club head speed, face angle, club path, angle of attack, ball speed, launch angle, launch direction, spin rate, spin axis, apex, smash factor, carry, total, deviation</td></tr>
 <tr><th scope="row">Weight</th><td>5.22 oz (7.79 oz with tripod)</td></tr>
@@ -77,6 +91,33 @@ def build():
 <p>Ceiling height is a separate question. Garmin's manual only asks for enough height that nothing blocks your backswing or follow-through. Our {L('/guides/golf-simulator-ceiling-height/', 'ceiling height guide')} covers what that means by golfer height.</p>
 <div class="callout warm"><b>Short room?</b>If you have less than about 14 ft, a camera unit that sits beside the ball needs only swing room. The {L('/launch-monitors/square-golf-launch-monitor-review/', 'Square Golf')} is the under-$1,000 option built that way, though it is indoor only.</div>
 
+<h2 id="accuracy">Accuracy, according to independent testers</h2>
+<p>We have not tested it ourselves. These are the comparisons we found against tour-grade units:</p>
+<ul>
+<li><strong>Garmin's own tolerances</strong>, quoted by Plugged In Golf from Garmin's TrackMan comparisons: club speed within 3 mph, ball speed within 1 mph, launch angle and direction within 1 degree, carry within 5 yards.</li>
+<li><strong>Golf Insider UK</strong> (vs TrackMan): ball speed, carry and total distance accurate, club head speed close. Spin and lateral error were weaker, with club path and face angle off by 1 to 4 degrees, and no strike location.</li>
+<li><strong>Golf Monthly</strong>: after going through the bag in range mode, carries matched its on-course numbers, and club and ball speeds matched TrackMan.</li>
+<li><strong>MyGolfSpy</strong>: ball speed and distance reliable on straight shots, but on curving shots results were sometimes long and sometimes short. Its testing scored the R10 85 out of 100 for accuracy, with spin the weak point.</li>
+<li><strong>Plugged In Golf</strong>: spin was the one number that went out of line, more often with wedges and mishits, where it read high.</li>
+</ul>
+{table(['Metric', 'What testers found'], [
+    ['Ball speed', 'Accurate (Golf Insider UK, Golf Monthly)'],
+    ['Club head speed', 'Close to TrackMan'],
+    ['Carry and total', 'Good outdoors; short into nets for some owners'],
+    ['Club path, face angle', 'Ballpark: 1–4° off TrackMan'],
+    ['Spin', 'Least reliable, especially indoors and on wedges'],
+], 'Sources linked below.')}
+<p>Why spin is harder: Garmin explains that radar units measure total spin but calculate spin axis from the ball flight, and indoors there is very little flight to read. Garmin partnered with Titleist on Pro V1 RCT balls, which are built to give radar units a cleaner spin read indoors.</p>
+
+<h2 id="tips">How to get better indoor numbers</h2>
+<ul>
+<li><strong>Use RCT balls indoors.</strong> Titleist RCT balls are designed for radar spin capture.</li>
+<li><strong>Give it more flight.</strong> Garmin says a longer ball-to-net distance can improve accuracy; one forum owner saw better readings at 9 to 10 ft.</li>
+<li><strong>Align carefully.</strong> Plugged In Golf advises lining yourself up with the unit as well as you can and judging consistency rather than chasing a single "wrong" number.</li>
+<li><strong>Keep firmware current.</strong> Owners on Garmin's forum tie some short-carry complaints to firmware versions.</li>
+<li><strong>Real balls only.</strong> Foam or limited-flight balls do not work with the radar.</li>
+</ul>
+
 <h2 id="owners">What owners report</h2>
 <p>We do not test hardware ourselves. This section pulls together what owners say in public threads and verified-buyer reviews.</p>
 <ul>
@@ -84,14 +125,17 @@ def build():
 <li><strong>Retail ratings are solid.</strong> Target's listing shows 4.3 out of 5 from 509 reviews, and the top reviews praise value for the price (Target notes some reviews are incentivized).</li>
 <li><strong>Range use is the sweet spot.</strong> GOLF.com called it probably the best personal launch monitor at $500 or less, which matches the outdoor-first design.</li>
 </ul>
-<p class="small">{V('Add 2–3 Reddit r/Golfsimulator or GolfWRX owner reports with links before publish')}</p>
+<ul>
+<li><strong>Calculated numbers drift.</strong> One verified CDW buyer compared it with a TrackMan at a GOLFTEC: club speed and spin matched well, but carry read 30 to 40 yards short with driver and 10 to 15 yards short with a 7-iron.</li>
+<li><strong>App-dependent experience.</strong> Another buyer had early problems that turned out to be the app, and was surprised that swing video needs the paid membership.</li>
+</ul>
 
 <h2 id="software">Software and what it costs</h2>
 <div class="tbl-wrap rv"><table><thead><tr><th scope="col">Option</th><th scope="col">What you get</th><th scope="col">Cost</th></tr></thead><tbody>
 <tr><th scope="row">Garmin Golf app (free)</th><td>Practice data, session history</td><td class="num">$0</td></tr>
-<tr><th scope="row">Garmin Golf membership</th><td>Home Tee Hero course play (42,000+ courses), weekly tournaments</td><td><span class="num">$9.99/mo or $99.99/yr</span> {V('price at launch; confirm current')}</td></tr>
+<tr><th scope="row">Garmin Golf membership</th><td>Home Tee Hero course play in the standalone Home Tee Hero app (43,000+ courses), weekly tournaments</td><td><span class="num">$9.99/mo or $99.99/yr</span></td></tr>
 <tr><th scope="row">Awesome Golf</th><td>Arcade-style sim; does not need the Garmin membership</td><td class="num">$14.99/mo, $159.99/yr or $349.99 once</td></tr>
-<tr><th scope="row">E6 Connect</th><td>Listed as compatible by Garmin</td><td>Separate purchase {V('price')}</td></tr>
+<tr><th scope="row">E6 Connect</th><td>Five courses included; more graphics-heavy than Home Tee Hero</td><td>Extra courses sold separately</td></tr>
 <tr><th scope="row">GSPro</th><td>Not officially supported by Garmin</td><td>—</td></tr>
 </tbody></table></div>
 
@@ -101,7 +145,7 @@ def build():
 <tr><th scope="row">Target bundle with 1 year included</th><td class="num">$599.99</td><td class="num">2 × $99.99</td><td class="num">{money(round(y3_bundle,2))}</td></tr>
 <tr><th scope="row">Sale price, pay membership all 3 years</th><td class="num">$399.99</td><td class="num">3 × $99.99</td><td class="num">{money(round(y3_sale,2))}</td></tr>
 </tbody></table></div>
-<p class="small">Membership price is the US launch price; check the current rate in the Garmin Golf app.</p>
+<p class="small">Membership price as listed by PlayBetter in December 2026.</p>
 
 <h2 id="alternatives">How it compares under $1,000</h2>
 <div class="tbl-wrap rv"><table><thead><tr><th scope="col">Model</th><th scope="col">Price</th><th scope="col">Tracking</th><th scope="col">Room depth</th><th scope="col">Sim fee</th></tr></thead><tbody>
@@ -111,10 +155,13 @@ def build():
 </tbody></table></div>
 <p>See all three side by side in {L('/launch-monitors/best-launch-monitors-under-1000/', 'the best launch monitors under $1,000')}, or the wider field in {L('/launch-monitors/best-golf-launch-monitors/', 'our best golf launch monitors guide')}. If you mostly hit at the range, {L('/launch-monitors/best-portable-launch-monitors/', 'portable launch monitors')} and {L('/launch-monitors/best-outdoor-launch-monitors/', 'outdoor launch monitors')} are the better lists; on a tight budget, see {L('/launch-monitors/best-budget-launch-monitors/', 'budget launch monitors')}. Setting one up? Our {L('/launch-monitors/garmin-approach-r10-setup-guide/', 'R10 setup guide')} walks through placement and tilt.</p>
 
+<h2 id="verdict">Our verdict</h2>
+<p>The R10 is the best value for a golfer who practices at the range and sometimes at home. Ball speed and distance are trustworthy outdoors, the battery lasts a full session, and it costs less to run than most rivals. Indoors in a short room it is weaker, and its spin and face numbers are ballpark figures. If home is your main use, a camera unit beside the ball, such as the Square Golf, or the radar-plus-camera Rapsodo MLM2PRO, will serve you better.</p>
+
 <h2 id="method">How we researched this</h2>
-{how_block('We read Garmin\'s manual and FAQ, independent reviews from Tom\'s Guide and GOLF.com, retailer listings for current prices, and owner threads on Garmin\'s forum. We have not tested the R10 ourselves. Prices were checked on December 10, 2026.')}
+{how_block('We read Garmin\'s manual and FAQ, accuracy comparisons from Golf Insider UK, Golf Monthly, MyGolfSpy and Plugged In Golf, reviews from Tom\'s Guide and GOLF.com, retailer listings for current prices, and owner threads on Garmin\'s forum. We have not tested the R10 ourselves. Prices were checked on December 10, 2026.')}
 """
-    body_end = sources(src_items(['r10_manual', 'r10_faq', 'r10_toms', 'r10_yahoo', 'r10_9to5', 'r10_target', 'r10_forum_short', 'r10_forum_gspro', 'awesome_garmin', 'pb_r10_space', 'golfcom_r50']))
+    body_end = sources(src_items(['r10_manual', 'r10_faq', 'r10_toms', 'r10_yahoo', 'r10_9to5', 'r10_target', 'r10_forum_short', 'r10_forum_gspro', 'awesome_garmin', 'pb_r10_space', 'golfcom_r50', 'r10_pig', 'r10_giuk', 'r10_gm', 'r10_mgs', 'r10_mgs_hype', 'r10_cdw', 'r10_rct', 'r10_r50', 'r10_pb', 'r10_walmart', 'r10_htm']))
     rel = related([
         ('Best launch monitors under $1,000', 'R10, MLM2PRO and Square Golf compared', '/launch-monitors/best-launch-monitors-under-1000/'),
         ('Rapsodo MLM2PRO review', 'Radar plus cameras for about $700', '/launch-monitors/rapsodo-mlm2pro-review/'),
@@ -131,5 +178,5 @@ def build():
         crumbs=[('Home', '/'), ('Launch monitors', '/launch-monitors/'), ('Garmin Approach R10 review', URL)],
         hero_side=hero_side, body=body, tail=body_end,
         faq=faq, schema_extra=schema,
-        toc=[('specs', 'Specs'), ('space', 'Space you need'), ('owners', 'What owners report'), ('software', 'Software and cost'), ('alternatives', 'Alternatives'), ('method', 'How we researched'), ('faq', 'Questions'), ('sources', 'Sources')],
+        toc=[('specs', 'Specs'), ('space', 'Space you need'), ('accuracy', 'Accuracy'), ('tips', 'Better indoor numbers'), ('owners', 'What owners report'), ('software', 'Software and cost'), ('alternatives', 'Alternatives'), ('verdict', 'Verdict'), ('method', 'How we researched'), ('faq', 'Questions'), ('sources', 'Sources')],
         related=rel)

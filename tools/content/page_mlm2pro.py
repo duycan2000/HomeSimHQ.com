@@ -78,6 +78,49 @@ def build():
 <li><strong>Setup is tidy.</strong> PlayBetter singles out how well the hardware, tripod and instructions are put together.</li>
 </ul>
 
+<h2 id="metrics">What it measures, and what it calculates</h2>
+<p>Launch monitors mix measured numbers with numbers worked out from them. Knowing which is which tells you how much to trust each one. GolfLink lists six measured metrics on the MLM2PRO; Rapsodo's newer listing adds angle of attack and club path for eight measured in total.</p>
+{table(['Measured', 'Calculated'], [
+    ['Club speed', 'Carry distance'],
+    ['Ball speed', 'Total distance'],
+    ['Launch angle', 'Side carry'],
+    ['Launch direction', 'Smash factor'],
+    ['Spin rate (RPT balls)', 'Descent angle'],
+    ['Spin axis (RPT balls)', 'Apex and shot type'],
+], 'Source: GolfLink. Angle of attack and club path were added later per Rapsodo.')}
+<p>The practical point: ball speed, launch and spin drive everything else, so a good read on those makes the carry number believable. Without RPT balls you lose measured spin, and carry becomes more of an estimate, especially into a net.</p>
+
+<h2 id="using">What using it is like</h2>
+<h3>Setup</h3>
+<p>GolfLink connected the unit to the app in about a minute. Place it 6.5 to 8.5 ft behind the ball, aim it down the target line, and the app confirms when the ball is in the hitting zone. The app splits into Home, Play and Profile; Play holds the range, Rapsodo Combine, speed training and course play.</p>
+<h3>Video</h3>
+<p>Every shot comes with swing video, a shot tracer and a data overlay. GolfLink's one real frustration was exporting those videos: under half of its export attempts went through. Videos and sessions are easier to manage from Rapsodo's desktop cloud dashboard, which also exports data to CSV and compares clubs side by side.</p>
+<h3>On a TV</h3>
+<p>There is no direct TV app; you mirror your phone or tablet with AirPlay or screen mirroring. For a projected simulator, the PC app or GSPro is the cleaner route.</p>
+<h3>Battery and storage</h3>
+<p>GolfLink got about five hours of practice on a charge. Membership storage holds up to 10,000 videos, and 206 videos used under 5% of it.</p>
+
+<h2 id="range">At home vs at the range</h2>
+<p>Indoors into a net is where the RPT balls matter most. Golf Monthly says they are necessary for accurate data because the ball only flies a few feet before the net. Extra RPT balls cost about $70 a dozen beyond the sleeve in the box, per GolfLink.</p>
+<p>At a grass range the MLM2PRO works, but as you take divots the ball drifts out of the hitting zone and you have to move the unit. MyGolfSpy also notes it is a weaker fit for golfers whose main goal is outdoor spin numbers, since spin needs RPT balls that you will not want to lose on a range.</p>
+
+<h2 id="tips">Getting the most out of it</h2>
+<ul>
+<li><strong>Map your bag.</strong> Hit 5 to 10 shots with each club and note the average carry. Gaps between clubs show up fast.</li>
+<li><strong>Work on partial wedges.</strong> GolfLink found 40 to 100 yard wedge practice the quickest win.</li>
+<li><strong>Test before you buy clubs.</strong> Use it to compare demo clubs or settings on an adjustable driver for carry, spin and dispersion.</li>
+<li><strong>Keep the balls clean.</strong> RPT balls rely on their markings; scuffed or dirty balls read worse.</li>
+</ul>
+
+<h2 id="cons">The downsides to weigh</h2>
+<ul>
+<li>The yearly plan is $199.99, and most of the good features sit behind it.</li>
+<li>Spin needs RPT balls, about $70 a dozen.</li>
+<li>No putting on the MLM2PRO; the newer MLM2XPRO adds it.</li>
+<li>Radar needs a little over 14 ft of depth indoors.</li>
+<li>Ball drift on grass ranges means re-aiming during a session.</li>
+</ul>
+
 <h2 id="software">Membership and what it costs</h2>
 <p>Rapsodo now sells its plan as Core in its new app. Retailers still describe it differently: Rapsodo's FAQ lists a 45-day Premium trial with each MLM2PRO, while Carl's Place lists a 21-day Core trial.</p>
 {table(['Plan', 'What you get', 'Cost'], [
@@ -104,6 +147,9 @@ def build():
 ], 'Prices seen December 2026.')}
 <p>The R10 costs less to run and is the better pure range tool; Square Golf is the pick for short indoor rooms without fees. See all of them in the {L('/launch-monitors/best-launch-monitors-under-1000/', 'best launch monitors under $1,000')}, or build around one with our {L('/golf-simulators/best-budget-golf-simulators/', 'best budget golf simulators')}.</p>
 
+<h2 id="verdict">Our verdict</h2>
+<p>The Rapsodo MLM2PRO is still one of the safest buys under $1,000 if you will pay for the membership. It gives measured spin indoors, swing video on every shot and official GSPro support, and independent testers rate its accuracy well above its price. If you hate yearly fees, choose Square Golf; if you want putting on the simulator, pay the extra for the MLM2XPRO; if you mostly hit at the range, the Garmin R10 costs less to run.</p>
+
 <h2 id="method">How we researched this</h2>
 {how_block('We read Rapsodo\'s FAQ and listings, independent reviews from MyGolfSpy, GolfLink, Golf Monthly and PlayBetter, retailer pages for current prices and plan terms, and coverage of the newer MLM2XPRO. We have not tested the MLM2PRO ourselves. Prices were checked in December 2026.')}
 """
@@ -123,5 +169,5 @@ def build():
         h1='Rapsodo MLM2PRO Review', lede='Radar plus two cameras, measured spin and swing video for about $600. Here is what testers found, how much room it needs, and what the membership really costs.',
         crumbs=[('Home', '/'), ('Launch monitors', '/launch-monitors/'), ('Rapsodo MLM2PRO review', URL)],
         hero_side=hero_side, body=body, tail=tail, faq=faq, schema_extra=schema,
-        toc=[('specs', 'Specs'), ('space', 'Space you need'), ('accuracy', 'Accuracy'), ('owners', 'Owner reports'), ('software', 'Membership'), ('alternatives', 'Alternatives'), ('method', 'How we researched'), ('faq', 'Questions'), ('sources', 'Sources')],
+        toc=[('specs', 'Specs'), ('space', 'Space you need'), ('accuracy', 'Accuracy'), ('owners', 'Owner reports'), ('metrics', 'Measured vs calculated'), ('using', 'Using it'), ('range', 'Home vs range'), ('tips', 'Tips'), ('cons', 'Downsides'), ('software', 'Membership'), ('alternatives', 'Alternatives'), ('verdict', 'Verdict'), ('method', 'How we researched'), ('faq', 'Questions'), ('sources', 'Sources')],
         related=rel)
