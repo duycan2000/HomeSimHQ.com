@@ -180,4 +180,42 @@ def build_trust():
 <p>Please include the page address and what you think needs fixing. We check corrections against our sources and update the page when they hold up.</p>
 <h2 id="note">Please note</h2>
 <p>We are a research site, not a retailer. For orders, returns or warranty claims, contact the store or maker you bought from.</p>""")))
+    out.append(('editorial-policy.html', trust('/editorial-policy/', 'Editorial Policy | HomeSimHQ',
+        'How HomeSimHQ picks products, checks facts, keeps prices current, handles affiliate money and separates editorial choices from commercial ones.',
+        'Editorial Policy', 'The rules every HomeSimHQ page follows, from how products get picked to how we fix mistakes.',
+        """<h2 id="independence">Independence</h2>
+<p>Editors choose every product on our own. Brands cannot pay to be included, ranked higher or reviewed more kindly. We earn commissions when readers buy through some links, but commission rates never decide a pick, and we recommend products we earn nothing from when they are the better choice.</p>
+<h2 id="research">How a page gets made</h2>
+<ul>
+<li>We start from the maker's specs, manuals and published tolerances.</li>
+<li>We read independent tests from outlets that compare products against tour-grade launch monitors, and note who ran the test.</li>
+<li>We read owner reports on retailer sites and golf forums, and quote patterns rather than single angry or glowing reviews.</li>
+<li>We check US prices at retailers on the day we update a page, and say where and when we saw them.</li>
+</ul>
+<p>We do not run a test lab. We never write that we tested a product unless we did, and every review says how it was researched.</p>
+<h2 id="sources">Sources</h2>
+<p>Every buying guide and review links at least three outside sources, including at least one that is not the maker. Numbers we could not confirm are left out or marked as unconfirmed rather than guessed.</p>
+<h2 id="updates">Updates</h2>
+<p>Prices, plans and software change often in this category. Each page shows the date it was last updated. We recheck prices and subscription terms on buying guides and reviews at least every three months, and sooner when a product or plan changes.</p>
+<h2 id="ai">Use of AI tools</h2>
+<p>We use software, including AI tools, to help gather sources, check figures and draft text. A human editor decides what is published and is responsible for its accuracy.</p>
+<h2 id="corrections">Corrections</h2>
+<p>If we get something wrong, we fix it and note the change at the bottom of the page with the date. Spot an error? Tell us through our <a href="/contact/">contact page</a>. More on <a href="/corrections-policy/">how we handle corrections</a>.</p>""",
+        toc=[('independence', 'Independence'), ('research', 'How a page gets made'), ('sources', 'Sources'), ('updates', 'Updates'), ('ai', 'Use of AI tools'), ('corrections', 'Corrections')])))
+    out.append(('corrections-policy.html', trust('/corrections-policy/', 'Corrections Policy | HomeSimHQ',
+        'How HomeSimHQ handles errors: how to report one, how fast we respond, how corrections are labeled on the page, and what counts as a correction.',
+        'Corrections Policy', 'When we get something wrong, we fix it in the open.',
+        """<h2 id="report">How to report an error</h2>
+<p>Use our <a href="/contact/">contact page</a> and include the page address, what is wrong and, if you can, a source. Makers and retailers can use the same route to flag outdated specs or prices.</p>
+<h2 id="process">What happens next</h2>
+<ul>
+<li>We aim to review every report within three business days.</li>
+<li>If the report is right, we correct the page and update its date.</li>
+<li>Factual corrections, such as a wrong price, spec or plan term, get a short note at the end of the page saying what changed and when.</li>
+<li>Routine updates, such as a new sale price, are covered by the updated date and do not get a separate note.</li>
+</ul>
+<h2 id="not">What we will not change</h2>
+<p>We do not change a recommendation because a brand asks us to. We will change it when new evidence, such as a fresh independent test or a plan change, alters the picture.</p>
+<p>See also our <a href="/editorial-policy/">editorial policy</a> and <a href="/how-we-research/">how we research</a>.</p>""",
+        toc=[('report', 'Report an error'), ('process', 'What happens next'), ('not', 'What we will not change')])))
     return out

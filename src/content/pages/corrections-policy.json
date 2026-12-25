@@ -1,0 +1,51 @@
+{
+ "url": "/corrections-policy/",
+ "title": "Corrections Policy | HomeSimHQ",
+ "description": "How HomeSimHQ handles errors: how to report one, how fast we respond, how corrections are labeled on the page, and what counts as a correction.",
+ "h1": "Corrections Policy",
+ "lede": "When we get something wrong, we fix it in the open.",
+ "crumbs": [
+  {
+   "name": "Home",
+   "href": "/"
+  },
+  {
+   "name": "Corrections Policy",
+   "href": "/corrections-policy/"
+  }
+ ],
+ "body": "<h2 id=\"report\">How to report an error</h2>\n<p>Use our <a href=\"/contact/\">contact page</a> and include the page address, what is wrong and, if you can, a source. Makers and retailers can use the same route to flag outdated specs or prices.</p>\n<h2 id=\"process\">What happens next</h2>\n<ul>\n<li>We aim to review every report within three business days.</li>\n<li>If the report is right, we correct the page and update its date.</li>\n<li>Factual corrections, such as a wrong price, spec or plan term, get a short note at the end of the page saying what changed and when.</li>\n<li>Routine updates, such as a new sale price, are covered by the updated date and do not get a separate note.</li>\n</ul>\n<h2 id=\"not\">What we will not change</h2>\n<p>We do not change a recommendation because a brand asks us to. We will change it when new evidence, such as a fresh independent test or a plan change, alters the picture.</p>\n<p>See also our <a href=\"/editorial-policy/\">editorial policy</a> and <a href=\"/how-we-research/\">how we research</a>.</p>",
+ "tail": "",
+ "faq": [],
+ "schema": [
+  {
+   "@type": "WebPage",
+   "name": "Corrections Policy",
+   "url": "https://www.homesimhq.com/corrections-policy/"
+  }
+ ],
+ "updated": "2026-12-10",
+ "hero_side": "",
+ "toc": [
+  {
+   "id": "report",
+   "label": "Report an error"
+  },
+  {
+   "id": "process",
+   "label": "What happens next"
+  },
+  {
+   "id": "not",
+   "label": "What we will not change"
+  }
+ ],
+ "extra_js": "",
+ "extra_css": "",
+ "author": false,
+ "related": "",
+ "page_type": "trust",
+ "primary_keyword": "",
+ "published": "2026-12-22",
+ "draft": false
+}
