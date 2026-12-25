@@ -238,5 +238,17 @@
    "credit": "Chiputt Golf on Unsplash",
    "credit_url": "https://unsplash.com/photos/two-golf-mats-with-balls-on-wooden-floor-Bx1rf6cCZAo"
   }
+ ],
+ "/launch-monitors/foresight-gc3-review/": [
+  {
+   "slot": 1,
+   "src": "/images/golf-bay-hitting-screen.webp",
+   "alt": "Golfer hitting in a simulator bay, the kind of room setup the Foresight GC3 is built for",
+   "w": 1200,
+   "h": 800,
+   "caption": "Camera units sit beside the ball, so bays can stay compact.",
+   "credit": "A n v e s h on Unsplash",
+   "credit_url": "https://unsplash.com/photos/man-playing-top-golf-f-CULsU0Xxg"
+  }
  ]
 }
