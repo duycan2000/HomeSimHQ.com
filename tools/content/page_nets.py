@@ -34,7 +34,7 @@ def build():
               ['You want a solid frame that stays put in a garage', 'You might project onto it later'],
               ['You want the longest-lasting netting (some owners report fraying within a year)', 'You move it often (it is heavy)'],
               '', 'gosports-elite', 'tower', 'blue', where='Target'),
-        gcard(3, 'rukket-spdr', 'Best for wayward shots', 'Rukket Sports SPDR 10 x 7', V('US price'),
+        gcard(3, 'rukket-spdr', 'Best for wayward shots', 'Rukket Sports SPDR 10 x 7', '$319.99',
               ['10 ft wide x 7 ft tall', 'Side wings + overhang', 'Folds with net attached', 'Lifetime warranty'],
               'The side wings and overhang catch the shots that miss a normal net, which is why GOLF.com picks it for higher handicaps. MyGolfSpy liked that the frame folds with the net still on, so setup is quick.',
               ['You spray the ball and want extra coverage', 'You set up and pack away often'],
@@ -69,13 +69,13 @@ def build():
 <p>The best golf nets for home practice have a frame that does not wobble, netting that stops a driver at full speed, and enough width to catch your misses. For most people that means the Net Return Pro Series V2 if budget allows, or the GoSports ELITE if it does not. Below are six golf nets for every room and budget, with the space each one needs.</p>
 {{IMG1}}
 
-<h2 id="compare">Golf nets compared</h2>
+<h2 id="compare">The best golf nets compared</h2>
 {table(['Net', 'Price seen', 'Hitting area', 'Depth', 'Ball return', 'Frame', 'Durability claim'], [
     ['<a href="#net-return-pro">Net Return Pro V2</a>', '<span class="num">$695</span>', '8 ft x 7 ft 6 in', '3 ft 6 in', '<span class="yes">Yes</span>', 'Aluminum', '225 mph, 250,000 shots'],
     ['<a href="#gosports-elite">GoSports ELITE</a>', '<span class="num">$499.99</span>', '7 x 7 ft (10 ft option)', '42 in (7 ft)', '<span class="yes">Yes</span>', 'Steel', '10,000+ hits'],
-    ['<a href="#rukket-spdr">Rukket SPDR</a>', V('price'), '10 x 7 ft + wings', V('depth'), '<span class="no">No</span>', 'Folding metal', 'Lifetime warranty'],
+    ['<a href="#rukket-spdr">Rukket SPDR</a>', '<span class="num">$319.99</span>', '10 x 7 ft + wings', 'Not listed', '<span class="no">No</span>', 'Folding metal', 'Lifetime warranty'],
     ['<a href="#net-return-home">Net Return Home V2</a>', '<span class="num">from $549</span>', '7 x 7 ft', '3 ft 6 in', '<span class="yes">Yes</span>', 'Aluminum', '200 mph'],
-    ['<a href="#gosports-10x7">GoSports 10 x 7</a>', '<span class="num">$89.99</span>', '10 x 7 ft', V('depth'), 'Yes (basic)', 'Bow frame', '—'],
+    ['<a href="#gosports-10x7">GoSports 10 x 7</a>', '<span class="num">$89.99</span>', '10 x 7 ft', '3 ft', 'Yes (basic)', 'Bow frame', '—'],
     ['<a href="#net-return-jr">Net Return Jr V2</a>', '<span class="num">$295</span>', '4 ft 6 in square', '2 ft 4 in', '<span class="yes">Yes</span>', 'Aluminum', '—'],
 ], 'Prices seen at the retailer named on each pick, December 2026.')}
 
@@ -96,11 +96,11 @@ def build():
 <h2 id="routine">Getting the most from a golf net</h2>
 <p>A net shows contact and start line, not distance. Hit to a small target on the netting, work through your clubs, and finish with a few minutes of chipping. Our {L('/guides/how-to-practice-golf-at-home/', 'guide to practicing golf at home')} has routines for nets and mats, and the {L('/practice/best-putting-mats/', 'best putting mats')} round out a home practice corner. Handy with tools? See {L('/guides/diy-golf-net/', 'how to build a DIY golf net')}.</p>
 
-<h2 id="method">How we chose these golf nets</h2>
+<h2 id="method">How we chose the best golf nets</h2>
 {how_block('We compared maker specs and room sizes from The Net Return, GoSports and Rukket, test scores from MyGolfSpy, picks from GOLF.com and Golf Monthly, and owner reviews on Target, Walmart and Shop Indoor Golf. We have not tested these nets ourselves. Prices were checked in December 2026.')}
 """
     faq = [
-        ('What is the best golf net for home use?', 'The Net Return Pro Series V2 is the most recommended: it returns the ball, handles 225 mph ball speeds and comes with a 250,000-shot guarantee. The GoSports ELITE is a strong steel-frame option for less.'),
+        ('What is the best golf net for home use?', 'Of the best golf nets, the Net Return Pro Series V2 is the most recommended: it returns the ball, handles 225 mph ball speeds and comes with a 250,000-shot guarantee. The GoSports ELITE is a strong steel-frame option for less.'),
         ('Can you hit a driver into a golf net indoors?', 'Yes, with a net rated for driver speeds and enough ceiling height for a full swing, usually 9 to 10 ft. Check the net maker\'s minimum room size before buying.'),
         ('How much room do you need for a golf net?', 'The Net Return lists 10 ft wide, 8 ft 6 in tall and 14 ft long for the Pro Series V2. Smaller nets such as the Home Series need about 9 by 8 by 14 ft.'),
         ('How long do golf nets last?', 'It depends on use. Premium nets like the Net Return Pro Series carry a 250,000-shot guarantee, while some owners of cheaper nets report fraying within a year of regular use.'),

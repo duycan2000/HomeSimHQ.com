@@ -3,6 +3,7 @@ DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
 """Generic hubs (except /launch-monitors/, which has its own page) and trust pages."""
 import csv, json
 from helpers import *
+from hub_intros import *
 
 TM = {r['url']: r for r in csv.DictReader(open(os.path.join(DATA, 'golf-topical-map.csv')))}
 LINKS = json.load(open(os.path.join(DATA, 'links.json')))
@@ -22,10 +23,10 @@ def group(title, gid, urls, intro=''):
     p = f'<p>{intro}</p>' if intro else ''
     return f'<h2 id="{gid}">{title}</h2>{p}<div class="cards">{"".join(card(u) for u in urls)}</div>'
 
-def hub(url, title, desc, h1, lede, groups, quick, faq):
-    body = disclosure() + ''.join(group(*g) for g in groups) + '<h2 id="method">How we research</h2>' + how_block(
+def hub(url, title, desc, h1, lede, groups, quick, faq, intro='', intro_toc=None):
+    body = disclosure() + intro + ''.join(group(*g) for g in groups) + '<h2 id="method">How we research</h2>' + how_block(
         'Every page is built from maker specs and manuals, independent reviews, US retailer prices and owner reports. We do not run hands-on tests, and each page says what its sources are. Read more about <a href="/how-we-research/">how we research</a>.')
-    toc = [(g[1], g[0]) for g in groups if any(u in TM for u in g[2])] + ([('faq', 'Questions')] if faq else [])
+    toc = (intro_toc or []) + [(g[1], g[0]) for g in groups if any(u in TM for u in g[2])] + ([('faq', 'Questions')] if faq else [])
     hero_side = '<div class="quick rv"><h2>Start here</h2><ul>' + ''.join(
         f'<li><span class="tag">{t}</span><span><a href="{u}"><b>{n}</b></a></span></li>' for t, n, u in quick) + '</ul></div>'
     return page(url=url, title=title, description=desc, h1=h1, lede=lede, crumbs=[('Home', '/'), (h1, url)], hero_side=hero_side,
@@ -60,8 +61,8 @@ def build_hubs():
         [('Not sure', 'Best home golf simulators', '/golf-simulators/best-home-golf-simulators/'),
          ('Budget', 'Budget golf simulators', '/golf-simulators/best-budget-golf-simulators/'),
          ('Room check', 'Ceiling height guide', '/guides/golf-simulator-ceiling-height/')],
-        [('What makes up a home golf simulator?', 'A launch monitor to measure each shot, software to show it, a screen or net to hit into, a hitting mat and, for a full setup, a projector and enclosure.'),
-         ('How high does the ceiling need to be?', 'Most makers and dealers put the workable minimum at 9 ft and recommend 10 ft for a full driver swing. Taller golfers need more.')])))
+        [*FAQ_GS_EXTRA, ('What makes up a home golf simulator?', 'A launch monitor to measure each shot, software to show it, a screen or net to hit into, a hitting mat and, for a full setup, a projector and enclosure.'),
+         ('How high does the ceiling need to be?', 'Most makers and dealers put the workable minimum at 9 ft and recommend 10 ft for a full driver swing. Taller golfers need more.')], GS_INTRO, GS_TOC)))
     SR = '/simulator-room/'
     pages.append(('simulator-room.html', hub(
         SR, 'Golf Simulator Screens, Projectors, Mats and Software',
@@ -73,7 +74,7 @@ def build_hubs():
          ('Setup guides', 'setup', ['/guides/golf-simulator-projector-placement/', '/guides/golf-simulator-pc-requirements/', '/guides/golf-simulator-lighting/', '/guides/diy-golf-simulator-screen/', '/guides/golf-simulator-with-tv/'])],
         [('Projector', 'Best golf simulator projectors', '/simulator-room/best-golf-simulator-projectors/'),
          ('Mat', 'Best golf hitting mats', '/simulator-room/best-golf-hitting-mats/'),
-         ('Software', 'Best golf simulator software', '/simulator-room/best-golf-simulator-software/')], [])))
+         ('Software', 'Best golf simulator software', '/simulator-room/best-golf-simulator-software/')], FAQ_SR, SR_INTRO, SR_TOC)))
     PR = '/practice/'
     pages.append(('practice.html', hub(
         PR, 'Home Golf Practice Gear: Nets and Putting Mats',
@@ -82,7 +83,7 @@ def build_hubs():
         [('Buying guides', 'guides', kids(PR, ['best-list'])),
          ('Practice guides', 'how', ['/guides/how-to-practice-golf-at-home/', '/guides/diy-golf-net/', '/guides/putting-on-a-golf-simulator/']),
          ('Ready for more?', 'more', ['/simulator-room/best-golf-hitting-mats/', '/launch-monitors/best-budget-launch-monitors/'])],
-        [('Net', 'Best golf nets', '/practice/best-golf-nets/'), ('Putting', 'Best putting mats', '/practice/best-putting-mats/')], [])))
+        [('Net', 'Best golf nets', '/practice/best-golf-nets/'), ('Putting', 'Best putting mats', '/practice/best-putting-mats/')], FAQ_PR, PR_INTRO, PR_TOC)))
     GU = '/guides/'
     g = kids(GU)
     nums = [u for u in g if any(k in u for k in ['chart', 'smash', 'attack', 'club-path', 'numbers'])]
@@ -95,7 +96,7 @@ def build_hubs():
         'Golf Simulator Guides', 'Plain answers on rooms, costs, software and the numbers your launch monitor shows, each built from maker data and published research.',
         [('Basics and buying', 'basics', basics), ('Room and setup', 'room', room), ('Software and fees', 'software', soft), ('Launch monitor numbers', 'numbers', nums)],
         [('Room', 'Ceiling height', '/guides/golf-simulator-ceiling-height/'), ('Cost', 'Golf simulator cost', '/guides/golf-simulator-cost/'),
-         ('Basics', 'What is a launch monitor?', '/guides/what-is-a-launch-monitor/')], [])))
+         ('Basics', 'What is a launch monitor?', '/guides/what-is-a-launch-monitor/')], FAQ_GU, GU_INTRO, GU_TOC)))
     return pages
 
 def trust(url, title, desc, h1, lede, body, toc=None):

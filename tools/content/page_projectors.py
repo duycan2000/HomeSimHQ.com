@@ -61,7 +61,7 @@ def build():
 <p>The best golf simulator projectors are short-throw models bright enough for your room and mounted where your swing never casts a shadow. For most home bays that means a 1080p laser projector such as the BenQ AH700ST or AH500ST, at around $2,000. Spend more for 4K on a big screen, or less for a lamp model in a dark room.</p>
 {{IMG1}}
 
-<h2 id="compare">Golf simulator projectors compared</h2>
+<h2 id="compare">The best golf simulator projectors compared</h2>
 {table(['Projector', 'Price seen', 'Resolution', 'Lumens', 'Throw ratio', 'Light source', 'Best for'], [
     ['<a href="#ah700st">BenQ AH700ST</a>', '<span class="num">$2,299</span>', '1080p', '4,000', '0.69–0.83', 'Laser', 'Ceiling mount'],
     ['<a href="#ah500st">BenQ AH500ST</a>', '<span class="num">$1,999</span>', '1080p', '4,000', '0.5', 'Laser', 'Short rooms'],
@@ -96,11 +96,11 @@ def build():
 <h2 id="bay">The rest of the simulator room</h2>
 <p>The projector shines onto the screen inside an {L('/simulator-room/best-golf-simulator-enclosures/', 'enclosure')}, above a {L('/simulator-room/best-golf-hitting-mats/', 'hitting mat')}, and the picture comes from {L('/simulator-room/best-golf-simulator-software/', 'simulator software')} fed by a launch monitor. Not sure which launch monitor yet? Start with the {L('/launch-monitors/best-golf-launch-monitors/', 'best golf launch monitors')} or the complete {L('/golf-simulators/best-home-golf-simulators/', 'home golf simulator packages')}.</p>
 
-<h2 id="method">How we chose these golf simulator projectors</h2>
+<h2 id="method">How we chose the best golf simulator projectors</h2>
 {how_block('We compared maker specs from BenQ and Appotronics, US prices from Carl\'s Place, Best Buy and B&H, Projector Central\'s golf projector coverage and BenQ\'s own buying guides, which we treat as a maker source. We have not tested these projectors ourselves. Prices were checked in December 2026.')}
 """
     faq = [
-        ('What is the best projector for a golf simulator?', 'For most home bays, the BenQ AH700ST: 1080p laser, 4,000 lumens and a throw ratio made for ceiling mounting. In short rooms the BenQ AH500ST, with a 0.5 throw ratio, is easier to place.'),
+        ('What is the best projector for a golf simulator?', 'Of the best golf simulator projectors, the BenQ AH700ST suits most home bays: 1080p laser, 4,000 lumens and a throw ratio made for ceiling mounting. In short rooms the BenQ AH500ST, with a 0.5 throw ratio, is easier to place.'),
         ('Do I need a short throw projector for a golf simulator?', 'Almost always. A short throw lens lets the projector sit close to the screen or above the golfer without casting a shadow or sitting in the swing path.'),
         ('How many lumens do I need for a golf simulator?', 'About 3,000 in a dark room, 4,000 or more for garages and rooms with some light, and around 6,000 for bright spaces.'),
         ('Is 4K worth it for a golf simulator?', 'On large screens and in rooms that double as a theater, yes. On a typical 10 ft screen, many golfers are happy with 1080p.'),

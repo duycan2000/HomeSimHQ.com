@@ -25,6 +25,7 @@ const pages = defineCollection({
     extra_css: z.string().default(""),
     author: z.boolean().default(true),
     image: z.string().optional(),
+    takeaways: z.array(z.string()).default([]),
     published: z.coerce.date(),
     updated: z.coerce.date(),
     draft: z.boolean().default(false),

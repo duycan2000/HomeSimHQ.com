@@ -138,14 +138,14 @@ def build():
         ('Best launch monitors under $1,000', 'Square, MLM2PRO and R10 compared', '/launch-monitors/best-launch-monitors-under-1000/'),
         ('Rapsodo MLM2PRO review', 'Radar plus cameras, indoors and out', '/launch-monitors/rapsodo-mlm2pro-review/'),
         ('Best budget golf simulators', 'Full setups around the Square', '/golf-simulators/best-budget-golf-simulators/'),
-        ('All launch monitors', 'Every review and buying guide', '/launch-monitors/'),
+        ('Best golf launch monitors', 'Every price range ranked, with yearly fees', '/launch-monitors/best-golf-launch-monitors/'),
     ])
     desc = 'Square Golf launch monitor review: specs, space needs, what testers found on accuracy, credits vs subscription, 3-year cost and alternatives, December 2026.'
     schema = [article_schema(URL, 'Square Golf Launch Monitor Review', desc),
               {"@type": "Product", "name": "Square Golf Launch Monitor (Home Edition)", "brand": {"@type": "Brand", "name": "Square Golf"}, "category": "Golf launch monitor",
                "offers": {"@type": "Offer", "priceCurrency": "USD", "price": "699.99"}}]
     return 'square-golf-launch-monitor-review.html', page(
-        url=URL, title='Square Golf Launch Monitor Review: No-Fee Indoor Pick', description=desc,
+        url=URL, title='Square Golf Launch Monitor Review 2026: No-Fee Indoor Pick', description=desc,
         h1='Square Golf Launch Monitor Review', lede='A $700 camera launch monitor that sits beside the ball and skips the subscription. Here is what testers found, how much room it needs and where it falls short.',
         crumbs=[('Home', '/'), ('Launch monitors', '/launch-monitors/'), ('Square Golf launch monitor review', URL)],
         hero_side=hero_side, body=body, tail=tail, faq=faq, schema_extra=schema,

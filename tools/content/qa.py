@@ -9,7 +9,7 @@ TM = {r['url']: r for r in csv.DictReader(open(os.path.join(HERE, 'data', 'golf-
 FOCUS = json.load(open(os.path.join(HERE, 'data', 'focus.json'))) if os.path.exists(os.path.join(HERE, 'data', 'focus.json')) else {}
 BANNED = ['delve', 'dive into', 'game-changer', 'game changer', 'elevate your game', 'unlock', 'in the realm of', "it's worth noting", 'whether you\'re a beginner',
           'look no further', 'take your game to the next level', 'seamless', 'robust', 'cutting-edge', 'in conclusion', "in today's", 'when it comes to', 'practise', 'colour', 'licence']
-FLOOR = {'pillar': 1500, 'best-list': 1200, 'review': 1500, 'comparison': 900, 'guide': 700}
+FLOOR = {'pillar': 1500, 'best-list': 1200, 'review': 1500, 'comparison': 900, 'guide': 1200}
 
 def text(s):
     return H.unescape(re.sub(r'<[^>]+>', ' ', s))
@@ -19,8 +19,17 @@ def words(s):
 
 def check(d):
     url = d['url']; ptype = d['page_type']; issues = []; notes = []
-    if ptype in ('hub', 'trust', 'page', 'home'):
+    if ptype in ('trust', 'page', 'home'):
         return None
+    if ptype == 'hub':
+        t = text(d['lede'] + ' ' + d['body'] + ''.join(f['a'] for f in d['faq'])); n = len(words(t))
+        if len(d['title']) > 60: issues.append(f'title {len(d["title"])} chars')
+        if not (140 <= len(d['description']) <= 160): issues.append(f'desc {len(d["description"])} chars')
+        if n < 500: issues.append(f'hub {n} words < 500')
+        if len(set(re.findall(r'href="(/[^"#]*)"', d['body']))) < 5: issues.append('hub <5 internal links')
+        if '<table' not in d['body']: notes.append('hub without table')
+        if len(d['faq']) < 2: issues.append('hub <2 FAQ')
+        return url, '(hub)', n, max(0, 100 - 8 * len(issues) - 2 * len(notes)), issues, notes
     kw = (FOCUS.get(url) or d.get('primary_keyword') or TM.get(url, {}).get('primary_keyword', '')).lower()
     body = d['body'] + ''.join(f['a'] for f in d['faq']) + d['tail']
     full = d['lede'] + ' ' + body
@@ -37,9 +46,15 @@ def check(d):
     heads = ' '.join(re.findall(r'<h[23][^>]*>(.*?)</h[23]>', body)).lower()
     kw_core = [x for x in re.findall(r'[a-z0-9$]+', kw) if x not in ('best', 'the', 'a', 'for', 'of')]
     if kw not in heads and not all(x in heads for x in kw_core): issues.append('kw not in any H2/H3')
-    dens = t.lower().count(kw) * len(kw.split()) / max(n, 1) * 100
-    if dens < 0.4: notes.append(f'density {dens:.2f}%')
-    if dens > 2.5: issues.append(f'density {dens:.2f}% (stuffing)')
+    dens = t.lower().count(kw) / max(n, 1) * 100   # Rank Math: occurrences / words
+    if dens < 0.45: issues.append(f'kw density {dens:.2f}% (< 0.5% Rank Math)')
+    elif dens < 0.5: notes.append(f'kw density {dens:.2f}%')
+    if dens > 2.5: issues.append(f'kw density {dens:.2f}% (stuffing)')
+    if len('https://www.homesimhq.com' + url) > 75: notes.append('URL over 75 chars')
+    if not re.search(r'\d', d['title']): notes.append('no number in title')
+    if ptype in ('pillar', 'best-list', 'review', 'guide'):
+        if not d.get('takeaways'): issues.append('no key takeaways block (AEO)')
+        if len(d['faq']) < 3: issues.append('<3 FAQ (AEO)')
     imgs = re.findall(r'<img\b[^>]*>', body)
     if not imgs: issues.append('no image')
     elif not any(kw_core and all(x in (re.search(r'alt="([^"]*)"', i) or [None, ''])[1].lower() for x in kw_core) for i in imgs): issues.append('no image alt with kw')

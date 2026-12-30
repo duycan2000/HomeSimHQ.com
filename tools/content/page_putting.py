@@ -74,7 +74,7 @@ def build():
 <p>The best putting mats roll true, run at a speed close to a real green and are long enough for the putts you actually miss. For most homes that means the Perfect Practice V5 XL. If you want break, a wider green or a smart green with games, the picks below cover those too, from $65 to about $700.</p>
 {{IMG1}}
 
-<h2 id="compare">Putting mats compared</h2>
+<h2 id="compare">The best putting mats compared</h2>
 {table(['Mat', 'Price seen', 'Length', 'Speed (stimp)', 'Ball return', 'Break', 'Best for'], [
     ['<a href="#perfect-practice">Perfect Practice V5 XL</a>', '<span class="num">$179.99</span>', '15 ft 5 in', '10–14', '<span class="yes">Yes</span>', '<span class="no">No</span>', 'Long straight putts'],
     ['<a href="#wellputt">Wellputt 13 ft</a>', '<span class="num">$189</span>', '13 ft', '10–11.5', '<span class="no">No</span>', '<span class="no">No</span>', 'Drills'],
@@ -101,11 +101,11 @@ def build():
 <h2 id="more">More home practice</h2>
 <p>For full swings, pair your putting mat with one of the {L('/practice/best-golf-nets/', 'best golf nets')} and a mat from our {L('/simulator-room/best-golf-hitting-mats/', 'hitting mat guide')}. Our {L('/guides/how-to-practice-golf-at-home/', 'home practice guide')} has a weekly plan, and the {L('/practice/', 'practice hub')} lists everything we cover.</p>
 
-<h2 id="method">How we chose these putting mats</h2>
+<h2 id="method">How we chose the best putting mats</h2>
 {how_block('We compared maker specs and US retail prices, tested picks from Golf Monthly and Golf.com, hands-on reviews from MyGolfSpy, GolfLink and Breaking Eighty, and owner reviews on Golf Galaxy and Shop Indoor Golf. We have not tested these putting mats ourselves. Prices were checked in December 2026.')}
 """
     faq = [
-        ('What is the best putting mat?', 'For most golfers the Perfect Practice V5 XL: 15 ft 5 in of true-rolling surface, two hole sizes and a ball return for $179.99. For break, look at the PuttOUT AirBreak; for a real green, the Big Moss Augusta.'),
+        ('What is the best putting mat?', 'Of the best putting mats, most golfers should start with the Perfect Practice V5 XL: 15 ft 5 in of true-rolling surface, two hole sizes and a ball return for $179.99. For break, look at the PuttOUT AirBreak; for a real green, the Big Moss Augusta.'),
         ('Do putting mats actually help?', 'Yes, for start line and speed. Short daily sessions on a mat build a repeatable stroke. They help less with reading break unless the mat has slope.'),
         ('What stimp should a putting mat be?', 'Around 10 to 12 matches most club greens. Hard floors make a mat faster and thick carpet slows it down.'),
         ('How long should a putting mat be?', 'At least 9 ft for short putts; 12 to 15 ft if you want to practice lag putting. Measure your floor before buying.'),

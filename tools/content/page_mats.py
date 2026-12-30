@@ -76,7 +76,7 @@ def build():
 <p>The best golf hitting mats let you hit down on the ball the way you would on grass, without sending a jolt through your wrists and elbows. For a home simulator that usually means the SIGPRO Softy, a Fiberbuilt mat or a Carl's HotShot. A cheap, stiff mat is the one part of a simulator that can actually hurt you, so it is worth spending here.</p>
 {{IMG1}}
 
-<h2 id="compare">Golf hitting mats compared</h2>
+<h2 id="compare">The best golf hitting mats compared</h2>
 {table(['Mat', 'Price seen', 'Size', 'Thickness', 'Real tee', 'Surface', 'Use'], [
     ['<a href="#sigpro-softy">SIGPRO Softy</a>', '<span class="num">$999.99</span>', '4 x 7 ft', '2 3/8 in', '<span class="yes">Yes</span>', 'Soft foam strip', 'Indoor'],
     ['<a href="#fiberbuilt">Fiberbuilt Studio</a>', '<span class="num">$1,199</span>', '7 x 4 ft', '≈ 2 in', '<span class="yes">Yes</span>', 'Fiber grass turf', 'Indoor / outdoor'],
@@ -103,11 +103,11 @@ def build():
 <h2 id="rest">Building out the rest of the bay</h2>
 <p>The mat sits between the {L('/simulator-room/best-golf-impact-screens/', 'impact screen')} and the {L('/simulator-room/best-golf-simulator-projectors/', 'projector')}, inside an {L('/simulator-room/best-golf-simulator-enclosures/', 'enclosure')}. If you are still choosing the software to play, see {L('/simulator-room/best-golf-simulator-software/', 'the best golf simulator software')}. Practicing into a net instead? Our {L('/guides/how-to-practice-golf-at-home/', 'home practice guide')} and {L('/guides/diy-golf-net/', 'DIY net guide')} pair well with a smaller mat, and the {L('/guides/diy-golf-simulator/', 'DIY simulator guide')} covers a full build.</p>
 
-<h2 id="method">How we chose these golf hitting mats</h2>
+<h2 id="method">How we chose the best golf hitting mats</h2>
 {how_block('We compared specs and prices from Shop Indoor Golf, Carl\'s Place and Fiberbuilt, picks from Breaking Eighty and Golfer Geeks, MyGolfSpy\'s hands-on Softy review, Carl\'s Place\'s side-by-side ratings and owner reviews on retailer sites. We have not tested these mats ourselves. Prices were checked in December 2026.')}
 """
     faq = [
-        ('What is the best golf hitting mat for a simulator?', 'The SIGPRO Softy is the most popular simulator mat for its soft, replaceable strip that takes a real tee. Fiberbuilt mats feel most like real turf, and Carl\'s HotShot is the value pick for DIY bays.'),
+        ('What is the best golf hitting mat for a simulator?', 'Of the best golf hitting mats, the SIGPRO Softy is the most popular simulator mat for its soft, replaceable strip that takes a real tee. Fiberbuilt mats feel most like real turf, and Carl\'s HotShot is the value pick for DIY bays.'),
         ('Are golf hitting mats bad for your joints?', 'Stiff mats can be, because the club bounces instead of entering the turf. Soft strips, gel sections and fiber turf reduce the jolt, which is why they cost more.'),
         ('What size golf mat do I need?', '4 x 7 ft suits most single golfers. Choose 4 x 10 or 5 x 8 ft if left- and right-handed players share the setup or your launch monitor sits on the mat.'),
         ('How thick should a golf mat be?', 'Most simulator mats are 1 to 2 1/2 in thick. Thicker mats feel softer but raise you toward the ceiling, which matters in rooms near 9 ft.'),

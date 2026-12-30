@@ -8,7 +8,7 @@ def build():
         ('Square Golf', 699.99, 0, 'None'),
         ('Garmin R10', 599.99, 99.99, '$99.99/yr'),
         ('Rapsodo MLM2PRO', 699.99, 199.99, '$199.99/yr'),
-        ('SkyTrak ST MAX (sale)', 1695, 129.99, 'Essential $129.99/yr'),
+        ('SkyTrak ST MAX (sale)', 1695, 299.99, 'Core $299.99/yr (course play)'),
         ('Trackman iO Home', 13995, None, 'Year 1 included, then $700/yr'),
     ]
     rows = ''
@@ -21,7 +21,7 @@ def build():
                   'Camera plus dual Doppler radar, no club stickers, and it sits beside the ball so a short room is fine. It also goes to the range. The catch is a yearly membership for course play.',
                   ['You want one unit for the garage and the range', 'Your room is short on depth', 'You can live with a yearly plan'],
                   ['You want no subscription at all', 'You need more than about 4 hours of battery'],
-                  f'SkyTrak has replaced the SkyTrak+ with the ST MAX and ST PRO. {V("tier that includes course play")}'),
+                  'SkyTrak has replaced the SkyTrak+ with the ST MAX and ST PRO. Course play starts at Core ($299.99 a year, Foresight courses); Essential ($129.99) covers practice tools only.'),
         pick_card(2, 'mlm2pro', 'Best under $1,000',
                   'Radar and two cameras with impact video for $699.99, and a lifetime Premium option so the fee stops at some point.',
                   ['You hit indoors and outdoors', 'You want swing video', 'You have about 15 ft of depth'],
@@ -42,17 +42,17 @@ def build():
                   'FlightScope pitches the Gen2 as its no-subscription model, and the Pro Package for extra club data is now a one-time add-on.',
                   ['You never want a yearly fee', 'You use it outdoors as much as indoors'],
                   ['Your room is short (radar sits behind you)'],
-                  V('confirm Gen2 metrics, space and current price before publish')),
+                  'FlightScope listed it at $1,149 on sale (regular $1,299) in December 2026, with 18 to 20 data points depending on the listing and 8 E6 Connect courses included. Rain or Shine Golf\'s spec puts it about 8 ft behind the ball with 8 ft of ball flight in front.'),
         pick_card(7, 'blp', 'Foresight camera tech for less',
                   'Built on the same camera platform as the Foresight GC3, with a lower up-front price and a yearly plan instead.',
                   ['You want camera accuracy beside the ball', 'You are fine with a yearly plan'],
                   ['You want to own everything outright'],
-                  V('current retail price varies by bundle; confirm Gold tier price')),
+                  'Bushnell\'s own page lists Gold at $499 a year (GSPro access, $250 GSPro license extra); Golfer\'s Authority cites $599 under the September 2026 plan list, so check the tier price before buying. PlayBetter says it is now sold only in SimStudio packages.'),
         pick_card(8, 'gc3', 'Best premium portable camera',
                   'Three cameras, ball and club data, indoors and out. Seen at $3,999 against a $6,999.99 list price, bundled with a Bushnell rangefinder.',
                   ['You want camera data at the range and at home', 'You can wait for a sale'],
                   ['Fees matter: plans changed in Sep 2026'],
-                  V('confirm whether simulation needs an ongoing Foresight+ plan')),
+                  'Ball data works on the free tier; course play needs a paid Foresight+ tier every year (about $494 with a Course Pass).'),
         pick_card(9, 'r50', 'Best all-in-one with a built-in screen',
                   'Three cameras and a touchscreen simulator in the unit itself, so you can play without a PC.',
                   ['You want simulation without a PC', 'You want beside-the-ball placement'],
@@ -80,9 +80,9 @@ def build():
 <p>A launch monitor measures your club and ball at impact and works out where the shot would go. Prices run from $200 to over $13,000, and the right one depends on two things more than any spec: how deep your room is and whether you will also take it to the range. This guide ranks the twelve best golf launch monitors by the job each does best. If you are new to the category, start with {L('/guides/what-is-a-launch-monitor/', 'what a launch monitor is')}.</p>
 
 <h2 id="compare">The best golf launch monitors at a glance</h2>
-{compare_table(KEYS, 'Lowest price we saw on December 10, 2026; list price where no sale was found')}
+{compare_table(KEYS, 'The best golf launch monitors at the lowest price we saw on December 10, 2026; list price where no sale was found')}
 
-<h2 id="picks">The picks</h2>
+<h2 id="picks">The best golf launch monitors, ranked</h2>
 <ol class="picklist">{picks}</ol>
 
 <h3>Other models we are covering</h3>
@@ -100,10 +100,10 @@ def build():
 
 <h2 id="cost">The yearly fee changes the real price</h2>
 <p>Many launch monitors need a plan for course play or full data. Three years in, the fee can add more than the device cost on budget units.</p>
-<div class="tbl-wrap rv"><table><caption>Device plus three years of the plan needed for course play</caption><thead><tr><th scope="col">Model</th><th scope="col">Device</th><th scope="col">Plan</th><th scope="col">3-year total</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p class="small">{V('confirm which SkyTrak tier includes course play; Garmin price is the launch price')} Full plan details: {L('/guides/launch-monitor-subscription-costs/', 'launch monitor subscription costs')}.</p>
+<div class="tbl-wrap rv"><table><caption>Three-year cost of the best golf launch monitors: device plus the plan needed for course play</caption><thead><tr><th scope="col">Model</th><th scope="col">Device</th><th scope="col">Plan</th><th scope="col">3-year total</th></tr></thead><tbody>{rows}</tbody></table></div>
+<p class="small">SkyTrak course play needs Core ($299.99 a year); Essential covers practice only. Garmin's $99.99 is the launch price of Garmin Golf. Full plan details: {L('/guides/launch-monitor-subscription-costs/', 'launch monitor subscription costs')}.</p>
 
-<h2 id="choose">How to choose a launch monitor</h2>
+<h2 id="choose">How to choose between the best golf launch monitors</h2>
 <h3>Measure the room before the budget</h3>
 <p>Radar units such as the Garmin R10 and FlightScope Mevo Gen2 sit behind you and need room to watch the ball fly, so indoors they want a deep room. Camera units such as Square Golf, SkyTrak and the Foresight GC3 sit beside the ball and work in shorter spaces. Overhead units like the Uneekor EYE XO2 need ceiling height and a fixed install. Our {L('/guides/golf-simulator-ceiling-height/', 'ceiling height guide')} covers the vertical side.</p>
 <h3>Decide where you will use it</h3>
@@ -113,7 +113,7 @@ def build():
 <h3>Check the data you care about</h3>
 <p>Beginners mostly need carry distance and ball speed. Players working on their swing want club path, face angle and spin, which separates mid-range and premium units from entry radar.</p>
 
-<h2 id="budget">Shopping by budget</h2>
+<h2 id="budget">The best golf launch monitors by budget</h2>
 <ul class="chiprow">
 <li>{L('/launch-monitors/best-launch-monitors-under-500/', 'Under $500')}</li>
 <li>{L('/launch-monitors/best-launch-monitors-under-1000/', 'Under $1,000')}</li>
@@ -126,14 +126,14 @@ def build():
 </ul>
 <p>Building a full bay rather than buying a monitor alone? {L('/golf-simulators/best-home-golf-simulators/', 'The best home golf simulators')} covers complete packages.</p>
 
-<h2 id="left-out">What we left out</h2>
+<h2 id="left-out">What we left out of the best golf launch monitors</h2>
 <ul>
 <li><strong>SkyTrak+.</strong> SkyTrak lists it as no longer available; the ST MAX replaces it.</li>
 <li><strong>FlightScope Mevo+.</strong> FlightScope says it is in its final sales phase, with the Gen2 taking over.</li>
 <li><strong>Trackman 4.</strong> A pro and fitter tool priced well above home budgets; covered in our {L('/launch-monitors/trackman-launch-monitor-review/', 'Trackman review')}.</li>
 </ul>
 
-<h2 id="method">How we ranked these</h2>
+<h2 id="method">How we ranked the best golf launch monitors</h2>
 {how_block('We started from every launch monitor sold by major US golf retailers, then compared maker specs, space needs, yearly fees, independent reviews (GOLF.com, Golf Monthly, MyGolfSpy, Tom\'s Guide, GolfLink) and owner reports on Garmin\'s forum and retail sites. Each pick is ranked for a specific job, not by a single score. We have not tested these units ourselves. Prices checked December 10, 2026. Read more about <a href="/how-we-research/">how we research</a>.')}
 """
     keys = []
@@ -149,9 +149,9 @@ def build():
     ])
     faq = [
         ('What is the best golf launch monitor for home use?',
-         'For most home simulators we pick the SkyTrak ST MAX because it sits beside the ball, works in short rooms and also goes outdoors. Under $1,000, the Rapsodo MLM2PRO or the Square Golf, depending on your room.'),
+         'Of the best golf launch monitors for a home simulator, we pick the SkyTrak ST MAX because it sits beside the ball, works in short rooms and also goes outdoors. Under $1,000, the Rapsodo MLM2PRO or the Square Golf, depending on your room.'),
         ('Which launch monitors have no subscription?',
-         'The Square Golf (credits for its own courses), the Shot Scope LM1 and the FlightScope Mevo Gen2 have no subscription. Plans for others range from about $100 to $700 a year.'),
+         'Among the best golf launch monitors, the Square Golf (credits for its own courses), the Shot Scope LM1 and the FlightScope Mevo Gen2 have no subscription. Plans for others range from about $100 to $700 a year.'),
         ('How much room does a launch monitor need?',
          'Radar units that sit behind the ball need about 14–16 ft of depth for small models. Camera units that sit beside the ball and overhead units need only room to swing.'),
         ('Can you use a launch monitor outdoors?',

@@ -61,7 +61,7 @@ def build():
 <p>The best golf simulator software for most home bays is GSPro, at $250 a year on a Windows gaming PC. If you play from an iPad, E6 CONNECT is the pick, and Awesome Golf is the easy, cheaper choice for families. What you can run depends first on your launch monitor, so check compatibility before anything else.</p>
 {{IMG1}}
 
-<h2 id="compare">Golf simulator software compared</h2>
+<h2 id="compare">The best golf simulator software compared</h2>
 {table(['Software', 'Price seen', 'Runs on', 'Courses', 'Multiplayer', 'Best for'], [
     ['<a href="#gspro">GSPro</a>', '<span class="num">$250/yr</span>', 'Windows PC', 'Community library', '<span class="yes">Yes</span>', 'Realistic course play'],
     ['<a href="#e6">E6 Golf 2026 / CONNECT</a>', '<span class="num">$240–$450/yr</span>', 'PC; CONNECT also iPad', '15,000+ (CORE)', '<span class="yes">Yes</span>', 'iPad, wide device support'],
@@ -95,11 +95,11 @@ def build():
 <h2 id="setup">Putting the system together</h2>
 <p>Software is the last piece. You still need a {L('/simulator-room/best-golf-simulator-projectors/', 'projector')}, a {L('/simulator-room/best-golf-hitting-mats/', 'hitting mat')} and a screen, or you can buy one of the {L('/golf-simulators/best-home-golf-simulators/', 'best home golf simulator')} packages with software included. GSPro and Awesome Golf each get a full review in our {L('/simulator-room/', 'simulator room')} section as they publish.</p>
 
-<h2 id="method">How we chose this golf simulator software</h2>
+<h2 id="method">How we chose the best golf simulator software</h2>
 {how_block('We compared pricing and device support from GSPro, TruGolf resellers, FlightScope, Foresight and Awesome Golf, buying guides from Carl\'s Place, PlayBetter and Golfer\'s Authority, and owner comments in launch monitor forums. We have not tested this software ourselves. Prices and compatibility were checked in December 2026 and change often.')}
 """
     faq = [
-        ('What is the best golf simulator software?', 'For most home simulators, GSPro: realistic physics, a huge community course library and one yearly price of $250. It needs a Windows gaming PC and a supported launch monitor.'),
+        ('What is the best golf simulator software?', 'Of the best golf simulator software, GSPro suits most home simulators: realistic physics, a huge community course library and one yearly price of $250. It needs a Windows gaming PC and a supported launch monitor.'),
         ('Is there free golf simulator software?', 'Most launch monitors include a basic app with a range and some practice modes. Full course play almost always needs a paid plan, though E6 offers a couple of free courses to try.'),
         ('Can I run golf simulator software on an iPad?', 'Yes. E6 CONNECT and Awesome Golf run on an iPad with many launch monitors. GSPro needs a Windows PC.'),
         ('Do I need a gaming PC for a golf simulator?', 'For GSPro and E6 Golf 2026, yes: retailers list an RTX 3060 Ti or 3070 class graphics card and 16 GB of memory for 1080p.'),

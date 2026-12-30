@@ -18,8 +18,23 @@ const { title, description, image, ogType = "website", schema = [], breadcrumbs 
 const canonical = new URL(Astro.url.pathname, Astro.site ?? site.url).href;
 const crumbs = [{ name: "Home", href: "/" }, ...breadcrumbs];
 const graph = [
-  { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: `${site.url}/` },
-  { "@type": "WebSite", "@id": `${site.url}/#site`, url: `${site.url}/`, name: site.name, publisher: { "@id": `${site.url}/#org` } },
+  {
+    "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: `${site.url}/`,
+    logo: { "@type": "ImageObject", url: `${site.url}/favicon.svg` },
+    description: site.tagline,
+    knowsAbout: ["golf launch monitors", "home golf simulators", "golf simulator room size", "golf simulator projectors", "golf hitting mats", "golf simulator software"],
+    publishingPrinciples: `${site.url}/editorial-policy/`,
+    correctionsPolicy: `${site.url}/corrections-policy/`,
+    ethicsPolicy: `${site.url}/how-we-research/`,
+    ...(site.sameAs && site.sameAs.length ? { sameAs: site.sameAs } : {}),
+  },
+  { "@type": "WebSite", "@id": `${site.url}/#site`, url: `${site.url}/`, name: site.name, inLanguage: "en-US", publisher: { "@id": `${site.url}/#org` } },
+  {
+    "@type": "WebPage", "@id": canonical, url: canonical, name: title, description, inLanguage: "en-US",
+    isPartOf: { "@id": `${site.url}/#site` }, publisher: { "@id": `${site.url}/#org` },
+    ...(image ? { primaryImageOfPage: new URL(image, site.url).href } : {}),
+    speakable: { "@type": "SpeakableSpecification", cssSelector: [".lede", ".keypoints"] },
+  },
   { "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, item: new URL(c.href, site.url).href })) },
   ...schema,
 ];

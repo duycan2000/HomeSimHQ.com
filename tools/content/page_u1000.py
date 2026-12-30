@@ -7,7 +7,7 @@ def build():
     c = {'mlm2pro': 699.99 + 3 * 199.99, 'mlm_life': 699.99 + 599.99, 'square': 699.99, 'r10': 599.99 + 3 * 99.99, 'lm1': 199.99}
     faq = [
         ('What is the best launch monitor under $1,000?',
-         'For most people who want simulator play indoors and outdoors, the Rapsodo MLM2PRO. If your room is short, the Square Golf fits because it sits beside the ball and needs no subscription.'),
+         'Of the best launch monitors under $1,000, the Rapsodo MLM2PRO suits most people who want simulator play indoors and outdoors. If your room is short, the Square Golf fits because it sits beside the ball and needs no subscription.'),
         ('Is there a camera launch monitor under $1,000?',
          'Yes. The Square Golf uses a photometric camera and sells for $699.99. PlayBetter describes it as the only camera-based model under $1,000.'),
         ('Do launch monitors under $1,000 need a subscription?',
@@ -45,7 +45,7 @@ def build():
 <h2 id="compare">Best launch monitors under $1,000, side by side</h2>
 {compare_table(KEYS, 'Prices seen December 10, 2026. Fees are for simulator course play.')}
 
-<h2 id="picks">The picks</h2>
+<h2 id="picks">The best launch monitors under $1,000, ranked</h2>
 <ol class="picklist">{picks}</ol>
 
 <h2 id="room">Will it fit your room?</h2>
@@ -53,7 +53,7 @@ def build():
 <tr><th scope="row">Rapsodo MLM2PRO</th><td>6.5–8.5 ft behind the ball</td><td class="num">≈ 14.5–16.5 ft</td><td>Rapsodo spec via Shop Indoor Golf</td></tr>
 <tr><th scope="row">Garmin R10</th><td>6–8 ft behind the ball</td><td class="num">≈ 14–16 ft</td><td>Garmin FAQ</td></tr>
 <tr><th scope="row">Square Golf</th><td>Beside the ball</td><td>Room to swing</td><td>Rain or Shine Golf, PlayBetter</td></tr>
-<tr><th scope="row">Shot Scope LM1</th><td>Behind the ball</td><td>{V('not published; check manual')}</td><td>—</td></tr>
+<tr><th scope="row">Shot Scope LM1</th><td>Behind the ball</td><td>4–5 ft behind the ball (Shot Scope user guide via PlayBetter)</td><td>—</td></tr>
 </tbody></table></div>
 <p>Depth is only half of it. Ceiling height limits the swing whatever monitor you buy, so check our {L('/guides/golf-simulator-ceiling-height/', 'ceiling height guide')} too.</p>
 
@@ -61,7 +61,7 @@ def build():
 <div class="tbl-wrap rv"><table><caption>List price plus the fee needed for course play, paid every year</caption><thead><tr><th scope="col">Model</th><th scope="col">Device</th><th scope="col">Fees</th><th scope="col">3-year total</th></tr></thead><tbody>
 <tr><th scope="row">Shot Scope LM1</th><td class="num">$199.99</td><td>None</td><td class="num">{money(c['lm1'])}</td></tr>
 <tr><th scope="row">Square Golf</th><td class="num">$699.99</td><td>None (credits for its own courses)</td><td class="num">{money(c['square'])}</td></tr>
-<tr><th scope="row">Garmin R10</th><td class="num">$599.99</td><td>3 × $99.99 {V('confirm current price')}</td><td class="num">{money(round(c['r10'],2))}</td></tr>
+<tr><th scope="row">Garmin R10</th><td class="num">$599.99</td><td>3 × $99.99 (Garmin Golf launch price)</td><td class="num">{money(round(c['r10'],2))}</td></tr>
 <tr><th scope="row">Rapsodo MLM2PRO (yearly)</th><td class="num">$699.99</td><td>3 × $199.99</td><td class="num">{money(round(c['mlm2pro'],2))}</td></tr>
 <tr><th scope="row">Rapsodo MLM2PRO (lifetime)</th><td class="num">$699.99</td><td>$599.99 once</td><td class="num">{money(round(c['mlm_life'],2))}</td></tr>
 </tbody></table></div>
@@ -69,7 +69,7 @@ def build():
 
 <h2 id="stretch">If you can stretch past $1,000</h2>
 <ul>
-<li><strong>FlightScope Mevo Gen2, from $1,299.</strong> Radar plus camera with no subscription, and the Pro Package is now available for it as a one-time add-on {V('confirm Gen2 specs and price')}.</li>
+<li><strong>FlightScope Mevo Gen2, from $1,299.</strong> Radar plus camera with no subscription; FlightScope listed it at $1,149 on sale in December 2026, and the Pro Package for full club data is a one-time add-on.</li>
 <li><strong>SkyTrak ST MAX, $1,695 on sale (list $2,995).</strong> Camera plus dual radar, sits beside the ball, works indoors and outdoors. Course play needs a SkyTrak membership.</li>
 </ul>
 <p>Both appear in {L('/launch-monitors/best-golf-launch-monitors/', 'our full launch monitor rankings')}. For the tightest budgets, see {L('/launch-monitors/best-launch-monitors-under-500/', 'the best launch monitors under $500')}, and for range-first buyers, {L('/launch-monitors/best-outdoor-launch-monitors/', 'outdoor launch monitors')} or {L('/launch-monitors/best-portable-launch-monitors/', 'portable launch monitors')}.</p>
@@ -83,7 +83,7 @@ def build():
 </ol>
 <p>Accuracy claims at this price vary by setup; our {L('/guides/launch-monitor-accuracy/', 'launch monitor accuracy guide')} explains why.</p>
 
-<h2 id="method">How we chose</h2>
+<h2 id="method">How we chose the best launch monitors under $1,000</h2>
 {how_block('We shortlisted every launch monitor selling for under $1,000 from US retailers, then compared maker specs, space requirements, fees and independent reviews (GOLF.com, Golf Monthly, Tom\'s Guide, dealer reviews), plus owner reports. We have not tested these units ourselves. Prices checked December 10, 2026.')}
 """
     tail = sources(src_items(['mlm_pb', 'mlm_pb_sale', 'mlm_space', 'ros_mlm', 'mlm_awesome', 'ros_square', 'pb_square_space', 'sq_pb', 'sq_sig_review', 'sq_sig',

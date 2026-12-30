@@ -158,7 +158,7 @@ def build():
         ('Best launch monitors under $1,000', 'MLM2PRO, R10 and Square Golf compared', '/launch-monitors/best-launch-monitors-under-1000/'),
         ('Garmin Approach R10 review', 'The cheaper radar option', '/launch-monitors/garmin-approach-r10-review/'),
         ('Best budget golf simulators', 'Full setups around the MLM2PRO', '/golf-simulators/best-budget-golf-simulators/'),
-        ('All launch monitors', 'Every review and buying guide', '/launch-monitors/'),
+        ('Best golf launch monitors', 'Every price range ranked, with yearly fees', '/launch-monitors/best-golf-launch-monitors/'),
     ])
     desc = 'Rapsodo MLM2PRO review: specs, space needs, independent accuracy results, owner reports, membership costs and how it compares, checked December 2026.'
     schema = [article_schema(URL, 'Rapsodo MLM2PRO Review', desc),
